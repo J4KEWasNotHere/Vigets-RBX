@@ -24,24 +24,26 @@
 			</Vector3>
 			<float name="Gravity">196.199997</float>
 			<token name="IKControlConstraintSupport">0</token>
-			<token name="ImprovedAnimationConstraint">0</token>
 			<token name="ImprovedPhysicsReplication">0</token>
+			<token name="InputSinkEnabled">0</token>
 			<token name="LayeredClothingCacheOptimizations">0</token>
 			<token name="LuauTypeCheckMode">0</token>
 			<token name="MapTVRemoteToGamepadKeycodes">0</token>
 			<token name="MeshPartHeadsAndAccessories">0</token>
 			<token name="MeshStreamingAndImprovedLods">0</token>
 			<token name="ModelStreamingBehavior">0</token>
+			<token name="NextGenerationPhysicsSolver">0</token>
 			<token name="NextGenerationReplication">0</token>
+			<token name="ParticlesUseDynamicWind">0</token>
 			<token name="PathfindingUseImprovedSearch">0</token>
 			<token name="PhysicsSteppingMethod">0</token>
 			<token name="PlayerCharacterDestroyBehavior">0</token>
 			<token name="PlayerScriptsUseInputActionSystem">0</token>
 			<token name="PredictiveStreamingMode">0</token>
-			<token name="PrimalPhysicsSolver">0</token>
 			<token name="RejectCharacterDeletions">0</token>
 			<token name="RenderingCacheOptimizations">0</token>
-			<token name="ReplicateInstanceDestroySetting">0</token>
+			<token name="ReplicationFrequency">0</token>
+			<token name="ReplicationThroughput">0</token>
 			<token name="Retargeting">0</token>
 			<token name="SandboxedInstanceMode">0</token>
 			<token name="SignalBehavior2">0</token>
@@ -55,7 +57,6 @@
 			<token name="TouchEventsUseCollisionGroups">0</token>
 			<bool name="TouchesUseCollisionGroups">false</bool>
 			<token name="UseFixedSimulation">0</token>
-			<token name="UseInputSink">0</token>
 			<token name="UseNewLuauTypeSolver">1</token>
 			<token name="ValidateEnabledProximityPrompt">0</token>
 			<bool name="AutoSimulate">true</bool>
@@ -72,6 +73,9 @@
 				<Y>0</Y>
 				<Z>0</Z>
 			</Vector3>
+			<Content name="ExplorerIconContent">
+				<null></null>
+			</Content>
 			<token name="LevelOfDetail">0</token>
 			<CoordinateFrame name="ModelMeshCFrame">
 				<X>0</X>
@@ -98,6 +102,7 @@
 			<Ref name="PrimaryPart">null</Ref>
 			<float name="ScaleFactor">1</float>
 			<SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<OptionalCoordinateFrame name="WorldPivotData">
 				<CFrame>
 					<X>0</X>
@@ -119,6 +124,7 @@
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Workspace</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000002</UniqueId>
@@ -130,10 +136,11 @@
 				<float name="GrassLength">0.699999988</float>
 				<BinaryString name="MaterialColors"><![CDATA[AAAAAAAAan8/P39rf2Y/ilY+j35fi21PZmxvZbDqw8faiVpHOi4kHh4lZlw76JxKc3trhHta
 gcLgc4RKxr21zq2UlJSM]]></BinaryString>
-				<SharedString name="Materials">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<SharedString name="Materials">leDEa27wHRPaBssaK0OoqQ==</SharedString>
 				<BinaryString name="PhysicsGrid">AgMAAAAAAAAAAAAAAAA=</BinaryString>
 				<BinaryString name="SmoothGrid">AQU=</BinaryString>
 				<bool name="SmoothVoxelsUpgraded">false</bool>
+				<AssetContentMap name="VoxelGridAssetContentMap">[]</AssetContentMap>
 				<Color3 name="WaterColor">
 					<R>0.0500000007</R>
 					<G>0.330000013</G>
@@ -235,6 +242,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">Terrain</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000433</UniqueId>
@@ -243,18 +251,18 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 		<Item class="Camera" referent="RBXC61E6F7C265C4E5CBDE0FF03C8A6E333">
 			<Properties>
 				<CoordinateFrame name="CFrame">
-					<X>-57.4038811</X>
-					<Y>-80.52771</Y>
-					<Z>90.4475174</Z>
-					<R00>-0.77369833</R00>
-					<R01>-0.277974635</R01>
-					<R02>0.569316268</R02>
+					<X>-57.7454567</X>
+					<Y>-80.1968689</Y>
+					<Z>90.390007</Z>
+					<R00>-0.790910721</R00>
+					<R01>-0.284951836</R01>
+					<R02>0.541537344</R02>
 					<R10>-0</R10>
-					<R11>0.898607075</R11>
-					<R12>0.43875432</R12>
-					<R20>-0.633554161</R20>
-					<R21>0.339463472</R21>
-					<R22>-0.695250809</R22>
+					<R11>0.88496393</R11>
+					<R12>0.465659708</R12>
+					<R20>-0.611931503</R20>
+					<R21>0.368295252</R21>
+					<R22>-0.699927509</R22>
 				</CoordinateFrame>
 				<Ref name="CameraSubject">null</Ref>
 				<token name="CameraType">0</token>
@@ -276,12 +284,17 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				</CoordinateFrame>
 				<bool name="HeadLocked">true</bool>
 				<float name="HeadScale">1</float>
+				<token name="OrthographicMode">0</token>
+				<float name="OrthographicSize">35</float>
+				<token name="ProjectionType">0</token>
 				<bool name="VRTiltAndRollEnabled">false</bool>
+				<float name="ViewStretch">1</float>
 				<BinaryString name="AttributesSerialize"></BinaryString>
 				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">Camera</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000003ba</UniqueId>
@@ -295,6 +308,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">TimerService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000346</UniqueId>
@@ -307,6 +321,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">CollectionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000347</UniqueId>
@@ -349,6 +364,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">SoundService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000348</UniqueId>
@@ -361,6 +377,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">VideoCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000354</UniqueId>
@@ -373,6 +390,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">NonReplicatedCSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000355</UniqueId>
@@ -385,6 +403,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">CSGDictionaryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000356</UniqueId>
@@ -400,6 +419,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Chat</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000035c</UniqueId>
@@ -418,6 +438,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Players</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000035e</UniqueId>
@@ -430,6 +451,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ReplicatedFirst</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000361</UniqueId>
@@ -442,6 +464,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">TweenService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000363</UniqueId>
@@ -495,6 +518,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">MaterialService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000364</UniqueId>
@@ -515,6 +539,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">TextChatService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000365</UniqueId>
@@ -556,6 +581,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">ChatWindowConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000436</UniqueId>
@@ -601,6 +627,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">ChatInputBarConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000437</UniqueId>
@@ -646,6 +673,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">BubbleChatConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000438</UniqueId>
@@ -693,6 +721,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">ChannelTabsConfiguration</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000439</UniqueId>
@@ -706,6 +735,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">PermissionsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000367</UniqueId>
@@ -717,6 +747,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<string name="EmulatedCountryCode"></string>
 			<string name="EmulatedGameLocale"></string>
 			<bool name="PlayerEmulationEnabled">false</bool>
+			<bool name="PrerollAdEnabled">false</bool>
 			<bool name="PseudolocalizationEnabled">false</bool>
 			<BinaryString name="SerializedEmulatedPolicyInfo"></BinaryString>
 			<int name="TextElongationFactor">0</int>
@@ -725,6 +756,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">PlayerEmulatorService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000368</UniqueId>
@@ -738,6 +770,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">StudioData</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000036b</UniqueId>
@@ -766,23 +799,8 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<token name="DevTouchMovementMode">0</token>
 			<token name="EnableDynamicHeads">0</token>
 			<bool name="EnableMouseLockOption">true</bool>
-			<int64 name="GameSettingsAssetIDFace">0</int64>
-			<int64 name="GameSettingsAssetIDHead">0</int64>
-			<int64 name="GameSettingsAssetIDLeftArm">0</int64>
-			<int64 name="GameSettingsAssetIDLeftLeg">0</int64>
-			<int64 name="GameSettingsAssetIDPants">0</int64>
-			<int64 name="GameSettingsAssetIDRightArm">0</int64>
-			<int64 name="GameSettingsAssetIDRightLeg">0</int64>
-			<int64 name="GameSettingsAssetIDShirt">0</int64>
-			<int64 name="GameSettingsAssetIDTeeShirt">0</int64>
-			<int64 name="GameSettingsAssetIDTorso">0</int64>
 			<token name="GameSettingsAvatar">1</token>
 			<token name="GameSettingsR15Collision">0</token>
-			<NumberRange name="GameSettingsScaleRangeBodyType">0 1 </NumberRange>
-			<NumberRange name="GameSettingsScaleRangeHead">0.95 1 </NumberRange>
-			<NumberRange name="GameSettingsScaleRangeHeight">0.9 1.05 </NumberRange>
-			<NumberRange name="GameSettingsScaleRangeProportion">0 1 </NumberRange>
-			<NumberRange name="GameSettingsScaleRangeWidth">0.7 1 </NumberRange>
 			<float name="HealthDisplayDistance">100</float>
 			<bool name="LoadCharacterAppearance">true</bool>
 			<token name="LoadCharacterLayeredClothing">0</token>
@@ -790,12 +808,14 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<float name="NameDisplayDistance">100</float>
 			<Ref name="PlaceAvatarRules">null</Ref>
 			<int name="PlayerModuleStatus">0</int>
+			<token name="UseImprovedCharacterEvents">0</token>
 			<bool name="UserEmotesEnabled">true</bool>
 			<BinaryString name="AttributesSerialize"></BinaryString>
 			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">StarterPlayer</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000036d</UniqueId>
@@ -807,6 +827,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">StarterPlayerScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000434</UniqueId>
@@ -819,6 +840,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">StarterCharacterScripts</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000435</UniqueId>
@@ -832,6 +854,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">StarterPack</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000036e</UniqueId>
@@ -840,6 +863,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 	<Item class="StarterGui" referent="RBXD7FC2A8569894339891D904883AA5868">
 		<Properties>
 			<token name="ClipsDescendantsSupportsRotation">0</token>
+			<token name="InteractionMode">0</token>
 			<bool name="ResetPlayerGuiOnSpawn">true</bool>
 			<token name="RtlTextSupport">0</token>
 			<token name="ScreenOrientation">2</token>
@@ -852,6 +876,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">StarterGui</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000036f</UniqueId>
@@ -864,6 +889,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">LocalizationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000371</UniqueId>
@@ -876,6 +902,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Teleport Service</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000375</UniqueId>
@@ -888,6 +915,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">PhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000377</UniqueId>
@@ -901,6 +929,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">InsertService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000037a</UniqueId>
@@ -913,6 +942,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">InsertionHash</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000252a</UniqueId>
@@ -926,6 +956,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">GamePassService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000037b</UniqueId>
@@ -939,6 +970,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Debris</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000037c</UniqueId>
@@ -951,6 +983,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">CookiesService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000037d</UniqueId>
@@ -963,6 +996,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Selection</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000037e</UniqueId>
@@ -980,6 +1014,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">VRService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000382</UniqueId>
@@ -992,6 +1027,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ContextActionService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000383</UniqueId>
@@ -1004,6 +1040,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000384</UniqueId>
@@ -1017,6 +1054,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">AssetService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000385</UniqueId>
@@ -1029,6 +1067,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">TouchInputService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000387</UniqueId>
@@ -1036,11 +1075,13 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 	</Item>
 	<Item class="AvatarSettings" referent="RBX34389598F6794047846A12B6415A2561">
 		<Properties>
+			<int name="RulesSchemaVersion">0</int>
 			<BinaryString name="AttributesSerialize"></BinaryString>
 			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">AvatarSettings</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000038d</UniqueId>
@@ -1049,6 +1090,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 	<Item class="Packages" referent="RBXD0047688894E4F39A35FBF6A74904411">
 		<Properties>
 			<bool name="IsDehydrated">false</bool>
+			<bool name="OverridesRecalculated">false</bool>
 			<int name="ShellPackagesCount">0</int>
 			<int name="SkippedInstancesCount">0</int>
 			<BinaryString name="AttributesSerialize"></BinaryString>
@@ -1056,6 +1098,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Packages</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000391</UniqueId>
@@ -1068,23 +1111,10 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">GuidRegistryService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000392</UniqueId>
-		</Properties>
-	</Item>
-	<Item class="ServiceVisibilityService" referent="RBX3AD18C17E9C74BC0970B1BF071230A31">
-		<Properties>
-			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
-			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
-			<BinaryString name="AttributesSerialize"></BinaryString>
-			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-			<bool name="DefinesCapabilities">false</bool>
-			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-			<string name="Name">ServiceVisibilityService</string>
-			<int64 name="SourceAssetId">-1</int64>
-			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
-			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000003ae</UniqueId>
 		</Properties>
 	</Item>
 	<Item class="LuaWebService" referent="RBX22DA3C5963944872B1953D0385253F88">
@@ -1094,6 +1124,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">LuaWebService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300000399</UniqueId>
@@ -1106,6 +1137,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ProcessInstancePhysicsService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000039a</UniqueId>
@@ -1118,12 +1150,16 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ReplicatedStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000039b</UniqueId>
 		</Properties>
 		<Item class="Folder" referent="RBXC1C862A777874715BFFE380BD3F36880">
 			<Properties>
+				<Content name="ExplorerIconContent">
+					<null></null>
+				</Content>
 				<Color3 name="IconTint">
 					<R>0</R>
 					<G>0</G>
@@ -1134,6 +1170,7 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">J4KEWasNotHere_Vigets</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1b</UniqueId>
@@ -1164,6 +1201,7 @@ basis.start(plugin, pluginRoot)
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">main</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002427</UniqueId>
@@ -1171,6 +1209,9 @@ basis.start(plugin, pluginRoot)
 			</Item>
 			<Item class="Folder" referent="RBX0D73CF24278846D6973415BC58EB8CEA">
 				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
 					<Color3 name="IconTint">
 						<R>0</R>
 						<G>0</G>
@@ -1181,6 +1222,7 @@ basis.start(plugin, pluginRoot)
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">Packages</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002428</UniqueId>
@@ -1196,6 +1238,7 @@ basis.start(plugin, pluginRoot)
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">Fusion</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002429</UniqueId>
@@ -1203,6 +1246,9 @@ basis.start(plugin, pluginRoot)
 				</Item>
 				<Item class="Folder" referent="RBX48D2067F41BE44E3A555D7828B50A1E9">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -1213,12 +1259,16 @@ basis.start(plugin, pluginRoot)
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">_Index</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242a</UniqueId>
 					</Properties>
 					<Item class="Folder" referent="RBX07101B6A4AAB455BA20AA3DF63A4B4B5">
 						<Properties>
+							<Content name="ExplorerIconContent">
+								<null></null>
+							</Content>
 							<Color3 name="IconTint">
 								<R>0</R>
 								<G>0</G>
@@ -1229,6 +1279,7 @@ basis.start(plugin, pluginRoot)
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">elttob_fusion@0.2.0</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242b</UniqueId>
@@ -1315,12 +1366,16 @@ return restrictRead("Fusion", {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">fusion</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242c</UniqueId>
 							</Properties>
 							<Item class="Folder" referent="RBXE7CA5E5F22854B4581C85F00BC227F28">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -1331,6 +1386,7 @@ return restrictRead("Fusion", {
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Animation</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242d</UniqueId>
@@ -1561,6 +1617,7 @@ return Spring]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Spring</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242e</UniqueId>
@@ -1667,6 +1724,7 @@ return SpringScheduler]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">SpringScheduler</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000242f</UniqueId>
@@ -1816,6 +1874,7 @@ return Tween]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Tween</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002430</UniqueId>
@@ -1904,6 +1963,7 @@ return TweenScheduler]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">TweenScheduler</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002431</UniqueId>
@@ -1960,6 +2020,7 @@ return getTweenRatio]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">getTweenRatio</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002432</UniqueId>
@@ -2135,6 +2196,7 @@ return lerpType]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">lerpType</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002433</UniqueId>
@@ -2247,6 +2309,7 @@ return packType]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">packType</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002434</UniqueId>
@@ -2346,6 +2409,7 @@ return springCoefficients
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">springCoefficients</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002435</UniqueId>
@@ -2448,6 +2512,7 @@ return unpackType]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">unpackType</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002436</UniqueId>
@@ -2456,6 +2521,9 @@ return unpackType]]></ProtectedString>
 							</Item>
 							<Item class="Folder" referent="RBXFC279455C67048DBB33F29F6F70CCB4E">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -2466,6 +2534,7 @@ return unpackType]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Colour</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002437</UniqueId>
@@ -2533,6 +2602,7 @@ return Oklab
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Oklab</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002438</UniqueId>
@@ -2541,6 +2611,9 @@ return Oklab
 							</Item>
 							<Item class="Folder" referent="RBXC7A1358FAFB34E7C987C3A25A6A67E03">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -2551,6 +2624,7 @@ return Oklab
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Dependencies</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002439</UniqueId>
@@ -2620,6 +2694,7 @@ return captureDependencies
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">captureDependencies</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243a</UniqueId>
@@ -2662,6 +2737,7 @@ return initDependency]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">initDependency</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243b</UniqueId>
@@ -2699,6 +2775,7 @@ return {
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">sharedState</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243c</UniqueId>
@@ -2772,6 +2849,7 @@ return updateAll]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">updateAll</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243d</UniqueId>
@@ -2815,6 +2893,7 @@ return useDependency]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">useDependency</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243e</UniqueId>
@@ -2823,6 +2902,9 @@ return useDependency]]></ProtectedString>
 							</Item>
 							<Item class="Folder" referent="RBX84F684D6A8874518B2D5A7377DBD93FA">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -2833,6 +2915,7 @@ return useDependency]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Instances</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000243f</UniqueId>
@@ -2994,6 +3077,7 @@ return Children :: PubTypes.SpecialKey]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Children</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002440</UniqueId>
@@ -3028,6 +3112,7 @@ return Cleanup]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Cleanup</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002441</UniqueId>
@@ -3061,6 +3146,7 @@ return Hydrate]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Hydrate</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002442</UniqueId>
@@ -3110,6 +3196,7 @@ return New]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">New</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002443</UniqueId>
@@ -3158,6 +3245,7 @@ return OnChange]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">OnChange</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002444</UniqueId>
@@ -3208,6 +3296,7 @@ return OnEvent]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">OnEvent</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002445</UniqueId>
@@ -3265,6 +3354,7 @@ return Out
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Out</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002446</UniqueId>
@@ -3308,6 +3398,7 @@ return Ref]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Ref</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002447</UniqueId>
@@ -3448,6 +3539,7 @@ return applyInstanceProps]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">applyInstanceProps</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002448</UniqueId>
@@ -3572,6 +3664,7 @@ return {
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">defaultProps</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002449</UniqueId>
@@ -3580,6 +3673,9 @@ return {
 							</Item>
 							<Item class="Folder" referent="RBX4DAEFA3763954302B0458FFEFCC07B4B">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -3590,6 +3686,7 @@ return {
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Logging</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244a</UniqueId>
@@ -3635,6 +3732,7 @@ return logError]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">logError</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244b</UniqueId>
@@ -3683,6 +3781,7 @@ return logErrorNonFatal]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">logErrorNonFatal</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244c</UniqueId>
@@ -3720,6 +3819,7 @@ return logWarn]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">logWarn</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244d</UniqueId>
@@ -3779,6 +3879,7 @@ return {
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">messages</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244e</UniqueId>
@@ -3815,6 +3916,7 @@ return parseError]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">parseError</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000244f</UniqueId>
@@ -3976,6 +4078,7 @@ return nil]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">PubTypes</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002450</UniqueId>
@@ -3983,6 +4086,9 @@ return nil]]></ProtectedString>
 							</Item>
 							<Item class="Folder" referent="RBXD137D4A1A84E4C99B787F5C61E73A99D">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -3993,6 +4099,7 @@ return nil]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">State</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002451</UniqueId>
@@ -4119,6 +4226,7 @@ return Computed]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Computed</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002452</UniqueId>
@@ -4381,6 +4489,7 @@ return ForKeys]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">ForKeys</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002453</UniqueId>
@@ -4704,6 +4813,7 @@ return ForPairs]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">ForPairs</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002454</UniqueId>
@@ -4964,6 +5074,7 @@ return ForValues]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">ForValues</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002455</UniqueId>
@@ -5061,6 +5172,7 @@ return Observer]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Observer</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002456</UniqueId>
@@ -5137,6 +5249,7 @@ return Value]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">Value</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002457</UniqueId>
@@ -5166,6 +5279,7 @@ return unwrap]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">unwrap</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002458</UniqueId>
@@ -5327,6 +5441,7 @@ return nil]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Types</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002459</UniqueId>
@@ -5334,6 +5449,9 @@ return nil]]></ProtectedString>
 							</Item>
 							<Item class="Folder" referent="RBXA4BF43A633674268B1AB1E8E2C03619D">
 								<Properties>
+									<Content name="ExplorerIconContent">
+										<null></null>
+									</Content>
 									<Color3 name="IconTint">
 										<R>0</R>
 										<G>0</G>
@@ -5344,6 +5462,7 @@ return nil]]></ProtectedString>
 									<bool name="DefinesCapabilities">false</bool>
 									<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 									<string name="Name">Utility</string>
+									<BinaryString name="SerializedOverrides"></BinaryString>
 									<int64 name="SourceAssetId">-1</int64>
 									<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 									<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245a</UniqueId>
@@ -5370,6 +5489,7 @@ return {
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">None</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245b</UniqueId>
@@ -5437,6 +5557,7 @@ return cleanup]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">cleanup</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245c</UniqueId>
@@ -5461,6 +5582,7 @@ return doNothing]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">doNothing</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245d</UniqueId>
@@ -5492,6 +5614,7 @@ return isSimilar]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">isSimilar</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245e</UniqueId>
@@ -5518,6 +5641,7 @@ return needsDestruction]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">needsDestruction</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000245f</UniqueId>
@@ -5560,6 +5684,7 @@ return restrictRead]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">restrictRead</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002460</UniqueId>
@@ -5593,6 +5718,7 @@ return xtypeof]]></ProtectedString>
 										<bool name="DefinesCapabilities">false</bool>
 										<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 										<string name="Name">xtypeof</string>
+										<BinaryString name="SerializedOverrides"></BinaryString>
 										<int64 name="SourceAssetId">-1</int64>
 										<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 										<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002461</UniqueId>
@@ -5605,6 +5731,9 @@ return xtypeof]]></ProtectedString>
 			</Item>
 			<Item class="Folder" referent="RBX12938700074E4361892A3CE6F5D6DABD">
 				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
 					<Color3 name="IconTint">
 						<R>0</R>
 						<G>0</G>
@@ -5615,12 +5744,16 @@ return xtypeof]]></ProtectedString>
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">Components</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f16</UniqueId>
 				</Properties>
 				<Item class="Folder" referent="RBXDC6CCA449B66407FA08C0D60370C571E">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -5631,6 +5764,7 @@ return xtypeof]]></ProtectedString>
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">StudioComponents</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1d</UniqueId>
@@ -5682,6 +5816,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Background</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f4</UniqueId>
@@ -5804,6 +5939,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">BaseButton</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f5</UniqueId>
@@ -5976,6 +6112,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">BaseScrollFrame</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f6</UniqueId>
@@ -6164,6 +6301,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">ScrollArrow</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f7</UniqueId>
@@ -6408,6 +6546,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">ScrollBar</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f8</UniqueId>
@@ -6490,6 +6629,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">BoxBorder</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f9</UniqueId>
@@ -6530,6 +6670,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Button</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023fa</UniqueId>
@@ -6537,6 +6678,9 @@ end
 					</Item>
 					<Item class="Folder" referent="RBX5DBA782A91E54EACB81F5A52B1DCEDB6">
 						<Properties>
+							<Content name="ExplorerIconContent">
+								<null></null>
+							</Content>
 							<Color3 name="IconTint">
 								<R>0</R>
 								<G>0</G>
@@ -6547,6 +6691,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Licenses</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1e</UniqueId>
@@ -6583,6 +6728,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">StudioComponents</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002405</UniqueId>
@@ -7033,6 +7179,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Dropdown</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023fe</UniqueId>
@@ -7052,6 +7199,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">Constants</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023ff</UniqueId>
@@ -7161,6 +7309,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">DropdownItem</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002400</UniqueId>
@@ -7246,6 +7395,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Label</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002402</UniqueId>
@@ -7322,6 +7472,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Title</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002410</UniqueId>
@@ -7329,6 +7480,9 @@ end
 					</Item>
 					<Item class="Folder" referent="RBXAB1C20E7A974449A8EF7A734C8BA47EA">
 						<Properties>
+							<Content name="ExplorerIconContent">
+								<null></null>
+							</Content>
 							<Color3 name="IconTint">
 								<R>0</R>
 								<G>0</G>
@@ -7339,6 +7493,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Util</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1c</UniqueId>
@@ -7357,6 +7512,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">constants</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002412</UniqueId>
@@ -7543,6 +7699,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">getDragInput</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002413</UniqueId>
@@ -7596,6 +7753,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">getModifier</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002414</UniqueId>
@@ -7644,6 +7802,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">getMotionState</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002415</UniqueId>
@@ -7683,6 +7842,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">getSelectedState</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002416</UniqueId>
@@ -7718,6 +7878,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">getState</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002417</UniqueId>
@@ -7740,6 +7901,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">stripProps</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002418</UniqueId>
@@ -7858,6 +8020,7 @@ return themeProvider
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">themeProvider</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002419</UniqueId>
@@ -8024,6 +8187,7 @@ return nil]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">types</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000241a</UniqueId>
@@ -8044,6 +8208,7 @@ end]]></ProtectedString>
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">unwrap</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000241b</UniqueId>
@@ -8130,6 +8295,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">VerticalExpandingList</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000241d</UniqueId>
@@ -8174,6 +8340,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">MainButton</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002408</UniqueId>
@@ -8371,6 +8538,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">VerticalCollapsibleSection</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000241c</UniqueId>
@@ -8477,6 +8645,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">ScrollFrame</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000240b</UniqueId>
@@ -8540,6 +8709,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Seperator</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000240c</UniqueId>
@@ -8783,6 +8953,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Checkbox</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">78bf008835871b450a8df5660000499a</UniqueId>
@@ -8791,6 +8962,9 @@ end
 				</Item>
 				<Item class="Folder" referent="RBXC93620B6690341F595F899121B4D63FA">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -8801,6 +8975,7 @@ end
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">PluginComponents</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1f</UniqueId>
@@ -8839,6 +9014,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Toolbar</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f0</UniqueId>
@@ -8909,6 +9085,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">ToolbarButton</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f1</UniqueId>
@@ -8973,6 +9150,7 @@ end]]></ProtectedString>
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">Widget</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000023f2</UniqueId>
@@ -8982,6 +9160,9 @@ end]]></ProtectedString>
 			</Item>
 			<Item class="Folder" referent="RBX43E8A179CFDC406D9DED7203C59CA00C">
 				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
 					<Color3 name="IconTint">
 						<R>0</R>
 						<G>0</G>
@@ -8992,12 +9173,16 @@ end]]></ProtectedString>
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">Modules</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f1a</UniqueId>
 				</Properties>
 				<Item class="Folder" referent="RBXC53BED7D703B496B8BCD51D3073FD1E5">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -9008,6 +9193,7 @@ end]]></ProtectedString>
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">common</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f17</UniqueId>
@@ -9089,8 +9275,8 @@ return {
 				Applies = function(inst: Instance)
 					return inst:IsA("ModuleScript") and Reader.IsVideApp(inst)
 				end,
-				Run = function(inst: ModuleScript)
-					return Reader.VideAppToStory(inst)
+				Run = function(inst: ModuleScript, options)
+					return Reader.VideAppToStory(inst, options)
 				end,
 			},
 			{
@@ -9534,6 +9720,7 @@ return {
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">plugin-basis</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002420</UniqueId>
@@ -9588,6 +9775,7 @@ return {
 		local Modules = pluginRoot.Modules
 		local Constants = require(Modules.external.constants)
 		local Fetcher = require(Modules.external.fetcher)
+		local Imports = require(Modules.files["vide-imports"])
 
 		local button =
 			toolbar:CreateButton(`Settings`, `{Constants.Name} Settings`, Constants.SettingsIcon)
@@ -9602,6 +9790,18 @@ return {
 
 		local wrapCreations = Value(initialWrapCreations)
 		exported_settings.WrapCreations = wrapCreations
+
+		local initialNolint = pluginInstance:GetSetting("IncludeNolint")
+		if typeof(initialNolint) ~= "boolean" then
+			initialNolint = true
+		end
+
+		local includeNolint = Value(initialNolint)
+		exported_settings.IncludeNolint = includeNolint
+
+		local savedImports = pluginInstance:GetSetting("Imports")
+		local selectedImports = Value(if typeof(savedImports) == "table" then savedImports else {})
+		exported_settings.Imports = selectedImports
 
 		local function onSelectionChanged()
 			return
@@ -9697,6 +9897,33 @@ return {
 				TextColor3 = Color3.fromRGB(220, 220, 220),
 				TextSize = 14,
 			})
+		end
+
+		local function buildImportCheckboxes()
+			local checkboxes = {}
+			for index, info in Imports.Functions do
+				local name = info.Name
+				local since = if info.Since ~= "0.1" then ` ({info.Since}+)` else ""
+
+				table.insert(
+					checkboxes,
+					Checkbox({
+						Text = name .. since,
+						LayoutOrder = index,
+						Value = Value(selectedImports:get()[name] == true),
+						OnChange = function(value)
+							local updated = table.clone(selectedImports:get())
+							updated[name] = value
+							selectedImports:set(updated)
+							pcall(function()
+								pluginInstance:SetSetting("Imports", updated)
+							end)
+						end,
+					})
+				)
+			end
+
+			return makeCard(checkboxes, nil, 1)
 		end
 
 		local function buildVersionSections()
@@ -9799,6 +10026,25 @@ return {
 						end,
 					}),
 
+					Checkbox({
+						Text = "Include --!nolint",
+						Value = includeNolint,
+						OnChange = function(value)
+							includeNolint:set(value)
+							pcall(function()
+								pluginInstance:SetSetting("IncludeNolint", value)
+							end)
+						end,
+					}),
+
+					makeCard({
+						VerticalCollapsibleSection({
+							Text = "Import Functionality",
+							Collapsed = true,
+							[Children] = buildImportCheckboxes(),
+						}),
+					}, 0),
+
 					makeSectionHeader("Setup"),
 
 					makeCard({
@@ -9828,6 +10074,7 @@ return {
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">settings-basis</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">78bf008835871b450a8df56600003229</UniqueId>
@@ -9836,6 +10083,9 @@ return {
 				</Item>
 				<Item class="Folder" referent="RBX6BAAA44FE3BA4BED921F1BEC0C20657B">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -9846,6 +10096,7 @@ return {
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">external</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f18</UniqueId>
@@ -9858,8 +10109,8 @@ return {
 	Icon = "rbxassetid://135928770766655",
 	SettingsIcon = "rbxassetid://77235068921027",
 
-	Version = "1.0.14",
-	VersionTip = "",
+	Version = "1.1.2",
+	VersionTip = "-lts",
 
 	WidgetSize = Vector2.new(230, 200),
 	SettingsWidgetSize = Vector2.new(240, 220),
@@ -9876,6 +10127,7 @@ return Constants
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">constants</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002422</UniqueId>
@@ -10384,711 +10636,10 @@ return {
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">instance-properties</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002423</UniqueId>
-						</Properties>
-					</Item>
-					<Item class="ModuleScript" referent="RBX59275CC906844BFDB4E551BAA7A843B6">
-						<Properties>
-							<Content name="LinkedSource"><null></null></Content>
-							<ProtectedString name="Source"><![CDATA[return {
-	Part = {
-		Material = Enum.Material.Plastic,
-		Size = Vector3.new(4, 1, 2),
-		Anchored = false,
-		Shape = Enum.PartType.Block,
-
-		Color = Color3.fromRGB(163, 162, 165),
-		Transparency = 0,
-		Reflectance = 0,
-		CanCollide = true,
-		CanTouch = true,
-		CanQuery = true,
-		CastShadow = true,
-		Locked = false,
-		Massless = false,
-		CollisionGroup = "Default",
-		RootPriority = 0,
-
-		TopSurface = Enum.SurfaceType.Studs,
-		BottomSurface = Enum.SurfaceType.Studs,
-		FrontSurface = Enum.SurfaceType.Smooth,
-		BackSurface = Enum.SurfaceType.Smooth,
-		LeftSurface = Enum.SurfaceType.Smooth,
-		RightSurface = Enum.SurfaceType.Smooth,
-	},
-
-	BillboardGui = {
-		ResetOnSpawn = false,
-		ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
-		Adornee = ".__readasnil",
-		Active = true,
-		Enabled = true,
-		ExtentsOffset = Vector3.new(0, 0, 0),
-		ExtentsOffsetWorldSpace = false,
-		LightInfluence = 1,
-		MaxDistance = math.huge,
-		PlayerToHideFrom = ".__readasnil",
-		Size = UDim2.fromOffset(200, 50),
-		SizeOffset = Vector2.new(0, 0),
-		StudsOffset = Vector3.new(0, 0, 0),
-		StudsOffsetWorldSpace = Vector3.new(0, 0, 0),
-		ClipsDescendants = false,
-		AlwaysOnTop = false,
-		DistanceStep = 0,
-		Brightness = 1,
-	},
-
-	CanvasGroup = {
-		GroupColor3 = Color3.new(1, 1, 1),
-		GroupTransparency = 0,
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Active = false,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-		SelectionImageObject = ".__readasnil",
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 100, 0, 100),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	Frame = {
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Active = false,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 100, 0, 100),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	ImageButton = {
-		AutoButtonColor = true,
-		HoverImage = "",
-		Image = "rbxasset://textures/ui/GuiImagePlaceholder.png",
-		PressedImage = "",
-		ResampleMode = Enum.ResamplerMode.Default,
-		ScaleType = Enum.ScaleType.Stretch,
-		Selectable = true,
-		Selected = false,
-		Size = UDim2.new(0, 100, 0, 100),
-		SliceCenter = Rect.new(0, 0, 0, 0),
-		SliceScale = 1,
-		Style = Enum.ButtonStyle.Custom,
-		TileSize = UDim2.new(1, 0, 1, 0),
-
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Active = true,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		ImageColor3 = Color3.new(1, 1, 1),
-		ImageTransparency = 0,
-		ImageRectOffset = Vector2.new(0, 0),
-		ImageRectSize = Vector2.new(0, 0),
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-	},
-
-	ImageLabel = {
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Active = false,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		Image = "rbxasset://textures/ui/GuiImagePlaceholder.png",
-		ImageColor3 = Color3.new(1, 1, 1),
-		ImageTransparency = 0,
-		ImageRectOffset = Vector2.new(0, 0),
-		ImageRectSize = Vector2.new(0, 0),
-		ResampleMode = Enum.ResamplerMode.Default,
-		Rotation = 0,
-		ScaleType = Enum.ScaleType.Stretch,
-		SliceCenter = Rect.new(0, 0, 0, 0),
-		SliceScale = 1,
-		TileSize = UDim2.new(1, 0, 1, 0),
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 100, 0, 100),
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	ScreenGui = {
-		ClipToDeviceSafeArea = true,
-		ResetOnSpawn = true,
-		SafeAreaCompatibility = Enum.SafeAreaCompatibility.FullscreenExtension,
-		ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets,
-		ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
-		Enabled = true,
-		IgnoreGuiInset = false,
-		DisplayOrder = 0,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-	},
-
-	ScrollingFrame = {
-		AutomaticCanvasSize = Enum.AutomaticSize.None,
-		BottomImage = "rbxasset://textures/ui/Scroll/scroll-bottom.png",
-		HorizontalScrollBarInset = Enum.ScrollBarInset.None,
-		MidImage = "rbxasset://textures/ui/Scroll/scroll-middle.png",
-		Selectable = true,
-		SelectionGroup = true,
-		Size = UDim2.new(0, 100, 0, 100),
-		TopImage = "rbxasset://textures/ui/Scroll/scroll-top.png",
-
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		ScrollBarImageColor3 = Color3.new(0, 0, 0),
-		ScrollBarThickness = 12,
-		ScrollBarImageTransparency = 0,
-		ScrollingEnabled = true,
-		ScrollingDirection = Enum.ScrollingDirection.XY,
-		VerticalScrollBarInset = Enum.ScrollBarInset.None,
-		VerticalScrollBarPosition = Enum.VerticalScrollBarPosition.Right,
-		CanvasSize = UDim2.new(0, 0, 2, 0),
-		CanvasPosition = Vector2.new(0, 0),
-		ElasticBehavior = Enum.ElasticBehavior.WhenScrollable,
-		Active = true,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-		Rotation = 0,
-
-		Position = UDim2.new(0, 0, 0, 0),
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = true,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	SurfaceGui = {
-		ZOffset = 0,
-		Face = Enum.NormalId.Front,
-		ClipsDescendants = true,
-		ResetOnSpawn = true,
-		ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
-		PixelsPerStud = 50,
-		LightInfluence = 1,
-		MaxDistance = 1000,
-		Enabled = true,
-		AlwaysOnTop = false,
-		Adornee = ".__readasnil",
-		SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud,
-		ToolPunchThroughDistance = 0,
-		CanvasSize = Vector2.new(200, 50),
-		Brightness = 1,
-		Active = true,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-	},
-
-	TextBox = {
-		ClearTextOnFocus = true,
-		CursorPosition = 1,
-		Font = Enum.Font.SourceSans,
-		FontFace = Font.new(
-			"rbxasset://fonts/families/SourceSansPro.json",
-			Enum.FontWeight.Regular,
-			Enum.FontStyle.Normal
-		),
-		MaxVisibleGraphemes = -1,
-		PlaceholderColor3 = Color3.fromRGB(128, 128, 128),
-		SelectionStart = -1,
-		Text = "TextBox",
-		TextColor3 = Color3.new(0, 0, 0),
-		TextSize = 14,
-		TextWrapped = false,
-		TextScaled = false,
-		TextXAlignment = Enum.TextXAlignment.Center,
-		TextYAlignment = Enum.TextYAlignment.Center,
-		TextTransparency = 0,
-		TextStrokeColor3 = Color3.new(0, 0, 0),
-		TextStrokeTransparency = 1,
-		TextTruncate = Enum.TextTruncate.None,
-		RichText = false,
-		LineHeight = 1,
-		PlaceholderText = "",
-		MultiLine = false,
-		TextEditable = true,
-		ShowNativeInput = true,
-		Active = true,
-		Selectable = true,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 200, 0, 50),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	TextButton = {
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		AutoButtonColor = true,
-		Font = Enum.Font.SourceSans,
-		FontFace = Font.new(
-			"rbxasset://fonts/families/SourceSansPro.json",
-			Enum.FontWeight.Regular,
-			Enum.FontStyle.Normal
-		),
-		Text = "Button",
-		TextColor3 = Color3.new(0, 0, 0),
-		TextSize = 14,
-		TextWrapped = false,
-		TextScaled = false,
-		TextXAlignment = Enum.TextXAlignment.Center,
-		TextYAlignment = Enum.TextYAlignment.Center,
-		TextTransparency = 0,
-		TextStrokeColor3 = Color3.new(0, 0, 0),
-		TextStrokeTransparency = 1,
-		TextTruncate = Enum.TextTruncate.None,
-		RichText = false,
-		LineHeight = 1,
-		Active = true,
-		Selectable = true,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-		MaxVisibleGraphemes = -1,
-		Selected = false,
-
-		Size = UDim2.new(0, 200, 0, 50),
-		Position = UDim2.new(0, 0, 0, 0),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.ButtonStyle.Custom,
-	},
-
-	TextLabel = {
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Font = Enum.Font.SourceSans,
-		FontFace = Font.new(
-			"rbxasset://fonts/families/SourceSansPro.json",
-			Enum.FontWeight.Regular,
-			Enum.FontStyle.Normal
-		),
-		MaxVisibleGraphemes = -1,
-		Text = "Label",
-		TextSize = 14,
-		TextWrapped = false,
-		TextScaled = false,
-		TextXAlignment = Enum.TextXAlignment.Center,
-		TextYAlignment = Enum.TextYAlignment.Center,
-		TextTransparency = 0,
-		TextStrokeColor3 = Color3.new(0, 0, 0),
-		TextStrokeTransparency = 1,
-		TextTruncate = Enum.TextTruncate.None,
-		RichText = false,
-		LineHeight = 1,
-		Active = false,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 200, 0, 50),
-		Rotation = 0,
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	UIStroke = {
-		ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual,
-		BorderOffset = Vector2.new(0, 0),
-		LineJoinMode = Enum.LineJoinMode.Round,
-		StrokeSizingMode = Enum.StrokeSizingMode.FixedSize,
-		Color = Color3.new(0, 0, 0),
-		Thickness = 1,
-		Transparency = 0,
-		ZIndex = 1,
-		Enabled = true,
-	},
-
-	UIShadow = {
-		Offset = UDim2.fromOffset(0, 0),
-		Spread = UDim2.fromOffset(0, 0),
-		BlurRadius = UDim.new(0, 20),
-		Color = Color3.new(0, 0, 0),
-		Transparency = 0.5,
-		ZIndex = -1,
-		Enabled = true,
-	},
-
-	UIListLayout = {
-		SortOrder = Enum.SortOrder.LayoutOrder,
-		FillDirection = Enum.FillDirection.Vertical,
-		Wraps = false,
-		Padding = UDim.new(0, 0),
-		ItemLineAlignment = Enum.ItemLineAlignment.Automatic,
-		HorizontalAlignment = Enum.HorizontalAlignment.Left,
-		VerticalAlignment = Enum.VerticalAlignment.Top,
-		VerticalFlex = Enum.UIFlexAlignment.None,
-		HorizontalFlex = Enum.UIFlexAlignment.None,
-	},
-
-	UIGridLayout = {
-		SortOrder = Enum.SortOrder.LayoutOrder,
-		FillDirection = Enum.FillDirection.Horizontal,
-		Wraps = false,
-		Padding = UDim.new(0, 0),
-		CellPadding = UDim2.new(0, 5, 0, 5),
-		CellSize = UDim2.new(0, 100, 0, 100),
-		FillDirectionMaxCells = 0,
-		StartCorner = Enum.StartCorner.TopLeft,
-		HorizontalAlignment = Enum.HorizontalAlignment.Left,
-		VerticalAlignment = Enum.VerticalAlignment.Top,
-	},
-
-	UIGradient = {
-		Enabled = true,
-		Offset = Vector2.new(0, 0),
-		Rotation = 0,
-		Transparency = NumberSequence.new(0),
-		Color = ColorSequence.new(Color3.new(1, 1, 1)),
-	},
-
-	UITableLayout = {
-		FillDirection = Enum.FillDirection.Vertical,
-		HorizontalAlignment = Enum.HorizontalAlignment.Left,
-		Padding = UDim2.new(0, 0, 0, 0),
-		VerticalAlignment = Enum.VerticalAlignment.Top,
-		SortOrder = Enum.SortOrder.LayoutOrder,
-		FillEmptySpaceColumns = false,
-		FillEmptySpaceRows = false,
-		MajorAxis = Enum.TableMajorAxis.RowMajor,
-	},
-
-	UIPageLayout = {
-		Animated = true,
-		EasingStyle = Enum.EasingStyle.Back,
-		TweenTime = 1,
-		CurrentPage = ".__readasnil",
-		SortOrder = Enum.SortOrder.LayoutOrder,
-		Circular = false,
-		GamepadInputEnabled = true,
-		ScrollWheelInputEnabled = true,
-		TouchInputEnabled = true,
-		EasingDirection = Enum.EasingDirection.Out,
-		Padding = UDim.new(0, 0),
-		FillDirection = Enum.FillDirection.Horizontal,
-		HorizontalAlignment = Enum.HorizontalAlignment.Left,
-		VerticalAlignment = Enum.VerticalAlignment.Top,
-	},
-
-	UIFlexItem = {
-		ItemLineAlignment = Enum.ItemLineAlignment.Automatic,
-		FlexMode = Enum.UIFlexMode.None,
-		GrowRatio = 0,
-		ShrinkRatio = 0,
-	},
-
-	UICorner = {
-		CornerRadius = UDim.new(0, 8),
-
-		BottomLeftRadius = UDim.new(0, 8),
-		BottomRightRadius = UDim.new(0, 8),
-		TopLeftRadius = UDim.new(0, 8),
-		TopRightRadius = UDim.new(0, 8),
-	},
-
-	UIPadding = {
-		PaddingTop = UDim.new(0, 0),
-		PaddingBottom = UDim.new(0, 0),
-		PaddingLeft = UDim.new(0, 0),
-		PaddingRight = UDim.new(0, 0),
-	},
-
-	UIAspectRatioConstraint = {
-		AspectRatio = 1,
-		AspectType = Enum.AspectType.FitWithinMaxSize,
-		DominantAxis = Enum.DominantAxis.Width,
-	},
-
-	UISizeConstraint = {
-		MinSize = Vector2.new(0, 0),
-		MaxSize = Vector2.new(math.huge, math.huge),
-	},
-
-	UIScale = {
-		Scale = 1,
-	},
-
-	UITextSizeConstraint = {
-		MinTextSize = 1,
-		MaxTextSize = 100,
-	},
-
-	VideoFrame = {
-		Active = false,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BackgroundTransparency = 0,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		LayoutOrder = 0,
-		Position = UDim2.new(0, 0, 0, 0),
-		Rotation = 0,
-		Selectable = false,
-
-		RollOffMaxDistance = 10000,
-		RollOffMinDistance = 1,
-		RollOffMode = Enum.RollOffMode.Inverse,
-
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-
-		SelectionGroup = false,
-		Size = UDim2.new(0, 100, 0, 100),
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Visible = true,
-		ZIndex = 1,
-
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Video = "",
-		Looped = false,
-		Playing = false,
-		TimePosition = 0,
-		Volume = 1,
-	},
-
-	ViewportFrame = {
-		BackgroundColor3 = Color3.new(1, 1, 1),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.new(0, 0, 0),
-		BorderSizePixel = 0,
-		Ambient = Color3.fromRGB(200, 200, 200),
-		LightColor = Color3.fromRGB(140, 140, 140),
-		LightDirection = Vector3.new(-1, -1, -1),
-		CurrentCamera = ".__readasnil",
-		ImageColor3 = Color3.new(1, 1, 1),
-		ImageTransparency = 0,
-		Active = false,
-		Selectable = false,
-		SelectionGroup = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-		Rotation = 0,
-
-		Position = UDim2.new(0, 0, 0, 0),
-		Size = UDim2.new(0, 100, 0, 100),
-		ZIndex = 1,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BorderMode = Enum.BorderMode.Outline,
-		ClipsDescendants = false,
-		Interactable = true,
-		Visible = true,
-		LayoutOrder = 0,
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Style = Enum.FrameStyle.Custom,
-	},
-
-	Camera = {
-		CameraSubject = ".__readasnil",
-		CameraType = Enum.CameraType.Custom,
-		CFrame = CFrame.identity,
-		FieldOfView = 70,
-		DiagonalFieldOfView = 88.877,
-		FieldOfViewMode = Enum.FieldOfViewMode.Vertical,
-		MaxAxisFieldOfView = 70,
-		Focus = CFrame.identity,
-		HeadLocked = true,
-		HeadScale = 1,
-		NearPlaneZ = -0.1,
-	},
-
-	WorldModel = {
-		Origin = CFrame.identity,
-		PrimaryPart = ".__readasnil",
-		Scale = 1,
-		WorldPivot = CFrame.identity,
-	},
-
-	InputActionLabel = {
-		Active = false,
-		AnchorPoint = Vector2.new(0, 0),
-		AutomaticSize = Enum.AutomaticSize.None,
-		BackgroundColor3 = Color3.fromRGB(255, 255, 255),
-		BackgroundTransparency = 0,
-		BorderColor3 = Color3.fromRGB(0, 0, 0),
-		BorderMode = Enum.BorderMode.Outline,
-		BorderSizePixel = 0,
-		ClipsDescendants = false,
-		Interactable = true,
-		InputAction = ".__readasnil",
-		LayoutOrder = 0,
-		Position = UDim2.new(0, 0, 0, 0),
-		Rotation = 0,
-		Selectable = false,
-		SelectionBehaviorDown = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorLeft = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorRight = Enum.SelectionBehavior.Escape,
-		SelectionBehaviorUp = Enum.SelectionBehavior.Escape,
-		SelectionGroup = false,
-		Size = UDim2.new(0, 100, 0, 100),
-		SizeConstraint = Enum.SizeConstraint.RelativeXY,
-		Visible = true,
-		ZIndex = 1,
-	},
-
-	UIDragDetector = {
-		ActivatedCursorIcon = "",
-		BoundingBehavior = Enum.UIDragDetectorBoundingBehavior.Automatic,
-		BoundingUI = ".__readasnil",
-		CursorIcon = "",
-		DragRelativity = Enum.UIDragDetectorDragRelativity.Absolute,
-		DragSpace = Enum.UIDragDetectorDragSpace.Parent,
-		DragStyle = Enum.UIDragDetectorDragStyle.TranslatePlane,
-		Enabled = true,
-		MaxDragAngle = 0,
-		MaxDragTranslation = UDim2.new(0, 0, 0, 0),
-		MinDragAngle = 0,
-		MinDragTranslation = UDim2.new(0, 0, 0, 0),
-		ResponseStyle = Enum.UIDragDetectorResponseStyle.Offset,
-		SelectionModeDragSpeed = UDim2.new(0, 300, 0, 300),
-		SelectionModeRotateSpeed = 90,
-		UIDragSpeedAxisMapping = Enum.UIDragSpeedAxisMapping.XY,
-	},
-}
-]]></ProtectedString>
-							<string name="ScriptGuid">{3A9B61B7-563E-40F4-A55B-34EA8FDFE3D2}</string>
-							<BinaryString name="AttributesSerialize"></BinaryString>
-							<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-							<bool name="DefinesCapabilities">false</bool>
-							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-							<string name="Name">instance-defaults</string>
-							<int64 name="SourceAssetId">-1</int64>
-							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
-							<UniqueId name="UniqueId">399d0685438e9f6b0a7e16680000217a</UniqueId>
 						</Properties>
 					</Item>
 					<Item class="ModuleScript" referent="RBXB6CCBA9BA5AA4FE194D34F43F8749A2C">
@@ -11307,6 +10858,7 @@ return Fetcher
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">fetcher</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">78bf008835871b450a8df56600003c6f</UniqueId>
@@ -11315,6 +10867,9 @@ return Fetcher
 				</Item>
 				<Item class="Folder" referent="RBX3A996B14E17747BAB10DCFD98FDCEA04">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -11325,6 +10880,7 @@ return Fetcher
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">files</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">222ea11849297ee50a7a299900001f19</UniqueId>
@@ -11602,6 +11158,7 @@ end
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">simple-linter</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002425</UniqueId>
@@ -11727,8 +11284,8 @@ local ResourceNameMap: { [string]: boolean } = {}
 local ResourcePathMap: { [string]: string } = {}
 
 local Constants = require("../external/constants")
-local InstanceProperties = require("../external/instance-properties") :: { [string]: { string } }
-local InstanceDefaults = require("../external/instance-defaults") :: { [string]: { [string]: any } }
+local Resolver = require("./property-resolver")
+local Imports = require("./vide-imports")
 
 local Lint = require("./simple-linter")
 
@@ -11827,33 +11384,6 @@ end
 
 -- Main Utility
 
-local function isDefaultValue(className: string, property: string, value: any): boolean
-	if property == "Name" and value == className then
-		return true
-	end
-
-	local classDefaults = InstanceDefaults[className]
-	if not classDefaults then
-		return false
-	end
-
-	local defaultValue = classDefaults[property]
-
-	if defaultValue == ".__readasnil" then
-		return value == nil
-	end
-
-	if defaultValue == nil then
-		return false
-	end
-
-	if typeof(value) == "number" and typeof(defaultValue) == "number" then
-		return math.abs(value - defaultValue) < 0.0001
-	end
-
-	return value == defaultValue
-end
-
 local function isModule(inst: ModuleScript?): boolean
 	if inst and typeof(inst) == "Instance" and inst:IsA("ModuleScript") then
 		return true
@@ -11889,154 +11419,6 @@ local function isComplexType(inst: Instance): boolean
 	return false
 end
 
-local ProperitesToExclude: { string } = { "IsLoaded" }
-
-local function serializeInstance(instance: Instance): InstanceData?
-	assert(
-		isAllowedType(instance) or isComplexType(instance),
-		`{instance.ClassName} is not a valid class name`
-	)
-
-	local data = {}
-	local properties = InstanceProperties[instance.ClassName]
-	if not properties then
-		return nil
-	end
-
-	local cornerOverrides: { [string]: boolean }
-	local forceIncludeCorners: boolean = false
-
-	if instance.ClassName == "UICorner" then
-		cornerOverrides = {}
-		local inst = instance :: UICorner
-
-		local tl = inst.TopLeftRadius
-		local tr = inst.TopRightRadius
-		local bl = inst.BottomLeftRadius
-		local br = inst.BottomRightRadius
-
-		if tl == tr and tr == bl and bl == br then
-			cornerOverrides["TopLeftRadius"] = true
-			cornerOverrides["TopRightRadius"] = true
-			cornerOverrides["BottomLeftRadius"] = true
-			cornerOverrides["BottomRightRadius"] = true
-
-			data["CornerRadius"] = tl
-		else
-			cornerOverrides["CornerRadius"] = true
-			forceIncludeCorners = true
-
-			data["TopLeftRadius"] = tl
-			data["TopRightRadius"] = tr
-			data["BottomLeftRadius"] = bl
-			data["BottomRightRadius"] = br
-		end
-	end
-
-	if not isDefaultValue(instance.ClassName, "Name", instance.Name) then
-		data["Name"] = instance.Name
-	end
-
-	data["ClassName"] = instance.ClassName
-
-	for _, property: string in properties do
-		if table.find(ProperitesToExclude, property) then
-			continue
-		end
-
-		if cornerOverrides and cornerOverrides[property] then
-			continue
-		end
-
-		if
-			forceIncludeCorners
-			and (
-				property == "TopLeftRadius"
-				or property == "TopRightRadius"
-				or property == "BottomLeftRadius"
-				or property == "BottomRightRadius"
-			)
-		then
-			continue
-		end
-
-		local value = instance[property]
-		if isDefaultValue(instance.ClassName, property, value) then
-			continue
-		end
-
-		data[property] = value
-	end
-
-	if #instance:GetChildren() > 0 then
-		data._children = {}
-
-		for _, child in instance:GetChildren() do
-			if isComplexType(child) then
-				table.insert(data._children, {
-					Name = child.Name,
-					ClassName = child.ClassName,
-					_complexInstance = child,
-				})
-			elseif isAllowedType(child) then
-				local ok, childData = pcall(serializeInstance, child)
-				if ok and childData then
-					table.insert(data._children, childData)
-				end
-			end
-		end
-	end
-
-	return data
-end
-
-local function createFromSerializedInstance(data: InstanceData): Instance
-	if data._complexInstance then
-		local ok, clone = pcall(function()
-			return (data._complexInstance :: Instance):Clone()
-		end)
-
-		assert(ok and clone, `Failed to clone complex instance for {data.Name}`)
-
-		if data.Name then
-			clone.Name = data.Name
-		end
-
-		return clone
-	end
-
-	local ok, instance = pcall(Instance.new, data.ClassName)
-
-	assert(
-		isAllowedType(instance) or isComplexType(instance),
-		`{data.ClassName} is not a valid class name`
-	)
-	assert(ok, `Cannot create an instance of class "{data.ClassName}" from {data.Name}`)
-
-	for property, value in data do
-		if property == "_children" then
-			for _, childData in value do
-				local child = createFromSerializedInstance(childData)
-				if child and (isAllowedType(child) or isComplexType(child)) then
-					child.Parent = instance
-				end
-			end
-		elseif property ~= "_complexInstance" then
-			local ok2, result = pcall(function()
-				instance[property] = value
-			end)
-
-			if not ok2 then
-				warn(
-					`Failed to set property: {property} on {instance.ClassName}: {tostring(result)}`
-				)
-			end
-		end
-	end
-
-	return instance
-end
-
 local function isVide(vide: any): boolean
 	if not isModule(vide) then
 		return false
@@ -12049,42 +11431,6 @@ local function isVide(vide: any): boolean
 	end
 
 	if typeof(data) == "table" and typeof(data.create) == "function" then
-		return true
-	end
-
-	return false
-end
-
-local function isVideApp(inst: any): boolean
-	if not isModule(inst) then
-		return false
-	end
-
-	local ok, data = pcall(require, inst)
-	if not ok then
-		if DEBUG then
-			warn(`Failed to require module {inst.Name}: {tostring(data)}`)
-		end
-		return false
-	end
-
-	return typeof(data) == "function"
-end
-
-local function isStory(story: any): boolean
-	if not isModule(story) then
-		return false
-	end
-
-	local ok, data = pcall(require, story)
-	if not ok then
-		if DEBUG then
-			warn(`Failed to require story module {story.Name}: {tostring(data)}`)
-		end
-		return false
-	end
-
-	if typeof(data) == "table" and typeof(data.story) == "function" then
 		return true
 	end
 
@@ -12143,6 +11489,196 @@ local function locateVide(): ModuleScript?
 	end
 
 	return nil
+end
+
+-- The required Vide library, used to build default-value baselines
+local function getVide(): any
+	local ok, module = pcall(locateVide)
+	if not ok or not module then
+		return nil
+	end
+	local required, vide = pcall(require, module)
+	return if required then vide else nil
+end
+
+local ProperitesToExclude: { string } = { "IsLoaded" }
+
+local function serializeInstance(instance: Instance): InstanceData?
+	assert(
+		isAllowedType(instance) or isComplexType(instance),
+		`{instance.ClassName} is not a valid class name`
+	)
+
+	local data = {}
+	local cornerOverrides: { [string]: boolean }
+	local forceIncludeCorners: boolean = false
+
+	if instance.ClassName == "UICorner" then
+		cornerOverrides = {}
+		local inst = instance :: UICorner
+
+		local tl = inst.TopLeftRadius
+		local tr = inst.TopRightRadius
+		local bl = inst.BottomLeftRadius
+		local br = inst.BottomRightRadius
+
+		if tl == tr and tr == bl and bl == br then
+			cornerOverrides["TopLeftRadius"] = true
+			cornerOverrides["TopRightRadius"] = true
+			cornerOverrides["BottomLeftRadius"] = true
+			cornerOverrides["BottomRightRadius"] = true
+
+			data["CornerRadius"] = tl
+		else
+			cornerOverrides["CornerRadius"] = true
+			forceIncludeCorners = true
+
+			data["TopLeftRadius"] = tl
+			data["TopRightRadius"] = tr
+			data["BottomLeftRadius"] = bl
+			data["BottomRightRadius"] = br
+		end
+	end
+
+	if instance.Name ~= instance.ClassName then
+		data["Name"] = instance.Name
+	end
+
+	data["ClassName"] = instance.ClassName
+
+	for property, value in Resolver.getChanged(instance, getVide()) do
+		if table.find(ProperitesToExclude, property) then
+			continue
+		end
+
+		-- UICorner radii were already handled above
+		if
+			cornerOverrides
+			and (cornerOverrides[property] or (forceIncludeCorners and data[property]))
+		then
+			continue
+		end
+
+		data[property] = value
+	end
+
+	if #instance:GetChildren() > 0 then
+		data._children = {}
+
+		for _, child in instance:GetChildren() do
+			if isComplexType(child) then
+				table.insert(data._children, {
+					Name = child.Name,
+					ClassName = child.ClassName,
+					_complexInstance = child,
+				})
+			elseif isAllowedType(child) then
+				local ok, childData = pcall(serializeInstance, child)
+				if ok and childData then
+					table.insert(data._children, childData)
+				end
+			end
+		end
+	end
+
+	return data
+end
+
+local function createFromSerializedInstance(data: InstanceData): Instance
+	if data._complexInstance then
+		local ok, clone = pcall(function()
+			return (data._complexInstance :: Instance):Clone()
+		end)
+
+		assert(ok and clone, `Failed to clone complex instance for {data.Name}`)
+
+		if data.Name then
+			clone.Name = data.Name
+		end
+
+		return clone
+	end
+
+	local instance: any = Resolver.createBaseline(data.ClassName, getVide())
+	assert(instance, `Cannot create an instance of class "{data.ClassName}" from {data.Name}`)
+	assert(
+		isAllowedType(instance) or isComplexType(instance),
+		`{data.ClassName} is not a valid class name`
+	)
+
+	for property, value in data do
+		if property == "_children" then
+			for _, childData in value do
+				local child = createFromSerializedInstance(childData)
+				if child and (isAllowedType(child) or isComplexType(child)) then
+					child.Parent = instance
+				end
+			end
+		elseif property ~= "_complexInstance" and property ~= "ClassName" then
+			local ok2, result = pcall(function()
+				instance[property] = value
+			end)
+
+			if not ok2 then
+				warn(
+					`Failed to set property: {property} on {instance.ClassName}: {tostring(result)}`
+				)
+			end
+		end
+	end
+
+	return instance
+end
+
+local function isVideApp(inst: any): boolean
+	if not isModule(inst) then
+		return false
+	end
+
+	local ok, data = pcall(require, inst)
+	if not ok then
+		if DEBUG then
+			warn(`Failed to require module {inst.Name}: {tostring(data)}`)
+		end
+		return false
+	end
+
+	return typeof(data) == "function"
+end
+
+local function isStory(story: any): boolean
+	if not isModule(story) then
+		return false
+	end
+
+	local ok, data = pcall(require, story)
+	if not ok then
+		if DEBUG then
+			warn(`Failed to require story module {story.Name}: {tostring(data)}`)
+		end
+		return false
+	end
+
+	if typeof(data) == "table" and typeof(data.story) == "function" then
+		return true
+	end
+
+	return false
+end
+
+-- require() caches by ModuleScript, so build from a temporary copy to pick up edits
+local function freshCopy(module: ModuleScript): ModuleScript
+	local copy = module:Clone()
+	copy.Parent = module.Parent
+	return copy
+end
+
+-- Removes the --!nolint header when the setting is off
+local function applyHeader(source: string, options: { [string]: any }?): string
+	if options and options.IncludeNolint == false then
+		return (source:gsub("^%-%-!nolint%s*", ""))
+	end
+	return source
 end
 
 -- Instance Reader
@@ -12228,6 +11764,14 @@ local function serializeValue(value: any): string
 		return `Vector2.new({fmt(value.X)}, {fmt(value.Y)})`
 	elseif t == "Vector3" then
 		return `Vector3.new({fmt(value.X)}, {fmt(value.Y)}, {fmt(value.Z)})`
+	elseif t == "CFrame" then
+		local parts = { value:GetComponents() }
+		for i, n in parts do
+			parts[i] = fmt(n)
+		end
+		return `CFrame.new({table.concat(parts, ", ")})`
+	elseif t == "BrickColor" then
+		return `BrickColor.new({string.format("%q", value.Name)})`
 	elseif t == "Instance" then
 		local ok, varName = pcall(function()
 			return registerResource(value)
@@ -12348,6 +11892,21 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 
 	local vide_path = if vide_inst then getRequirePath(vide_inst) else "nil"
 
+	local selected: { [string]: boolean } = (options and options.Imports) or {}
+
+	-- Reserve the template's own names so resources can't shadow them
+	CurrentResources = {}
+	ResourcePathMap = {}
+	ResourceNameMap = {}
+	for _, name in { "Vide", "create", "props", "resources", "elements", "isPreview", "RunService" } do
+		ResourceNameMap[name] = true
+	end
+	for name, enabled in selected do
+		if enabled then
+			ResourceNameMap[name] = true
+		end
+	end
+
 	local sourceCode = ""
 
 	if instance.ClassName == "ScreenGui" then
@@ -12408,9 +11967,19 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 		sourceCode = string.format(VIDE_TEMPLATE, vide_path, body)
 	end
 
+	local importLines, skipped = Imports.build(selected, getVide())
+	if #skipped > 0 then
+		warn(`Vigets: not available in this Vide version, skipped: {table.concat(skipped, ", ")}`)
+	end
+	if importLines ~= "" then
+		sourceCode = sourceCode:gsub("local create = Vide%.create", function(line)
+			return line .. "\n" .. importLines
+		end, 1)
+	end
+
 	local ModuleScript = Instance.new("ModuleScript")
 	ModuleScript.Name = `{instance.Name}-Vide`
-	ModuleScript.Source = Lint(sourceCode)
+	ModuleScript.Source = applyHeader(Lint(sourceCode), options)
 
 	if CurrentResources and #CurrentResources > 0 then
 		local resourceFolder = Instance.new("Folder")
@@ -12433,39 +12002,44 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 	return ModuleScript
 end
 
+-- Runs a component and returns the Instance it creates
+local function buildApp(appModule: ModuleScript, props: { [any]: any }): Instance?
+	-- ScreenGui components return a plain table in edit mode without this
+	props.__vigetOverride = true
+
+	local ok, App = pcall(require, appModule)
+	if not ok or typeof(App) ~= "function" then
+		warn(`Failed to require Vide module {appModule.Name}: {tostring(App)}`)
+		return nil
+	end
+
+	local ok2, instance = pcall(App, props)
+	if not ok2 or typeof(instance) ~= "Instance" then
+		warn(`Vide module {appModule.Name} did not return an Instance: {tostring(instance)}`)
+		return nil
+	end
+
+	return instance
+end
+
 function Reader.DeserializeFromVide(moduleScript: ModuleScript): Instance?
 	if not isModule(moduleScript) then
 		return nil
 	end
 
-	local ok, App = pcall(require, moduleScript)
-	if not ok or typeof(App) ~= "function" then
-		warn(`Failed to require Vide module {moduleScript.Name}: {tostring(App)}`)
-		return nil
-	end
+	local copy = freshCopy(moduleScript)
+	local instance = buildApp(copy, {})
+	copy:Destroy()
 
-	local ok2, instance = pcall(App, { __vigetOverride = true })
-	if not ok2 or typeof(instance) ~= "Instance" then
-		warn(`Vide module {moduleScript.Name} did not return an Instance: {tostring(instance)}`)
-		return nil
+	if instance then
+		instance.Parent = moduleScript.Parent or moduleScript
 	end
-
-	instance.Parent = moduleScript.Parent or moduleScript
 	return instance
 end
 
 -- Experimental
 
-local DYNAMIC_MARKER = "--> Dynamic Vide Element"
-
-local function isDynamicVideApp(moduleScript: ModuleScript): boolean
-	local ok, source = pcall(function()
-		return moduleScript.Source
-	end)
-	return ok and typeof(source) == "string" and source:find(DYNAMIC_MARKER, 1, true) ~= nil
-end
-
-function Reader.VideAppToStory(app: ModuleScript): ModuleScript?
+function Reader.VideAppToStory(app: ModuleScript, options: { [string]: any }?): ModuleScript?
 	if not isModule(app) then
 		return nil
 	end
@@ -12476,11 +12050,12 @@ function Reader.VideAppToStory(app: ModuleScript): ModuleScript?
 	local storyScript = Instance.new("ModuleScript")
 	storyScript.Name = `{app.Name}.story`
 
-	storyScript.Source = Lint(string.format(
+	local source = Lint(string.format(
 		STORY_TEMPLATE,
 		`script.Parent`, -- no exact path yet..
 		if videModule then getRequirePath(videModule) else "nil"
 	))
+	storyScript.Source = applyHeader(source, options)
 
 	storyScript.Parent = app
 	return storyScript
@@ -12497,38 +12072,20 @@ function Reader.DeserializeFromStory(moduleScript: ModuleScript): Instance?
 		return nil
 	end
 
-	local ok, AppFn = pcall(require, appModule)
-	if not ok or typeof(AppFn) ~= "function" then
-		warn(`Failed to require App for story {moduleScript.Name}: {tostring(AppFn)}`)
-		return nil
-	end
+	local appCopy = freshCopy(appModule :: ModuleScript)
+	local storyCopy = appCopy:FindFirstChild(moduleScript.Name)
 
-	local ok2, dynamic = pcall(isDynamicVideApp, appModule)
-	dynamic = ok2 and dynamic or false
-
-	local ok4, storyData = pcall(require, moduleScript)
-
-	local controls = (
-		ok4
-		and typeof(storyData) == "table"
-		and typeof(storyData.controls) == "table"
-	)
+	local ok, storyData = pcall(require, storyCopy)
+	local controls = (ok and typeof(storyData) == "table" and typeof(storyData.controls) == "table")
 			and storyData.controls
 		or {}
 
-	local props = table.clone(controls)
+	local instance = buildApp(appCopy, table.clone(controls))
+	appCopy:Destroy()
 
-	if dynamic then
-		props.__vigetOverride = true
+	if instance then
+		instance.Parent = appModule
 	end
-
-	local ok3, instance = pcall(AppFn, props)
-	if not ok3 or typeof(instance) ~= "Instance" then
-		warn(`Story {moduleScript.Name} did not return an Instance: {tostring(instance)}`)
-		return nil
-	end
-
-	instance.Parent = moduleScript.Parent or moduleScript
 	return instance
 end
 
@@ -12564,14 +12121,228 @@ return Reader
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">vide-reader</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002426</UniqueId>
 						</Properties>
 					</Item>
+					<Item class="ModuleScript" referent="RBX744DC0E7DB8346EA81F8524AECA4890C">
+						<Properties>
+							<Content name="LinkedSource"><null></null></Content>
+							<ProtectedString name="Source"><![CDATA[--!strict
+-- Adaptive property discovery: hand-written lists + ReflectionService.
+-- Place in Modules/files/ next to vide-reader.lua.
+
+local ReflectionService = game:GetService("ReflectionService")
+
+local Known = require("../external/instance-properties") :: { [string]: { string } }
+
+-- Not useful in generated code. Extend as you find noisy ones.
+local EXCLUDE = { Name = true, Parent = true, Archivable = true }
+
+-- Types that serializeValue() in vide-reader can write out correctly.
+-- Only filters properties found by reflection, not your hand-written ones.
+local SUPPORTED: { [string]: boolean } = {}
+for _, t in
+	string.split(
+		"string number boolean EnumItem UDim UDim2 Vector2 Vector3 Color3 "
+			.. "ColorSequence NumberSequence NumberRange Rect Font Instance CFrame BrickColor",
+		" "
+	)
+do
+	SUPPORTED[t] = true
+end
+
+local Resolver = {}
+local cache: { [string]: { string } } = {}
+
+function Resolver.getProperties(className: string): { string }
+	if cache[className] then
+		return cache[className]
+	end
+
+	local names = table.clone(Known[className] or {})
+	local ok, reflected = pcall(function()
+		return ReflectionService:GetPropertiesOfClass(className)
+	end)
+
+	if ok and reflected then
+		for _, prop in reflected :: any do
+			local deprecated = prop.Display and prop.Display.DeprecationMessage
+			if
+				prop.Serialized
+				and not deprecated
+				and prop.Permits.Read
+				and prop.Permits.Write
+				and not EXCLUDE[prop.Name]
+				and not table.find(names, prop.Name)
+			then
+				table.insert(names, prop.Name)
+			end
+		end
+	end
+
+	cache[className] = names
+	return names
+end
+
+-- What the generated code yields when a property is omitted
+function Resolver.createBaseline(className: string, vide: any): Instance?
+	if vide then
+		local ok, inst = pcall(function()
+			return vide.create(className)({})
+		end)
+		if ok then
+			return inst
+		end
+	end
+	local ok, inst = pcall(Instance.new, className :: any)
+	return if ok then inst else nil
+end
+
+-- Returns only the properties that differ from the baseline
+function Resolver.getChanged(instance: Instance, vide: any): { [string]: any }
+	local changed = {}
+	local baseline: any = Resolver.createBaseline(instance.ClassName, vide)
+
+	local known = Known[instance.ClassName] or {}
+
+	for _, name in Resolver.getProperties(instance.ClassName) do
+		pcall(function()
+			local value = (instance :: any)[name]
+			local writable = table.find(known, name) or SUPPORTED[typeof(value)]
+			if writable and (not baseline or value ~= baseline[name]) then
+				changed[name] = value
+			end
+		end)
+	end
+
+	if baseline then
+		baseline:Destroy()
+	end
+	return changed
+end
+
+return Resolver
+]]></ProtectedString>
+							<string name="ScriptGuid">{5CB27223-0F68-4623-BB0C-CB26300F403B}</string>
+							<BinaryString name="AttributesSerialize"></BinaryString>
+							<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+							<bool name="DefinesCapabilities">false</bool>
+							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+							<string name="Name">property-resolver</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
+							<int64 name="SourceAssetId">-1</int64>
+							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+							<UniqueId name="UniqueId">5333408c301944fd0b43e321000050e2</UniqueId>
+						</Properties>
+					</Item>
+					<Item class="ModuleScript" referent="RBXCA951B097D1B41B781A26A262A3B9AE9">
+						<Properties>
+							<Content name="LinkedSource"><null></null></Content>
+							<ProtectedString name="Source"><![CDATA[--!strict
+-- Which functions each Vide version exports (from centau/vide tags).
+-- `create` is left out because generated components always import it.
+-- When Vide gets a new release, add it to VERSION_ORDER.
+
+local VERSION_ORDER = { "0.1", "0.1.1", "0.2.0", "0.3.0", "0.3.1", "0.4.0", "0.4.1" }
+
+-- In the order they appear in the settings
+local FUNCTIONS: { { Name: string, Since: string } } = {
+	-- core
+	{ Name = "root", Since = "0.1" },
+	{ Name = "mount", Since = "0.1" },
+	{ Name = "source", Since = "0.1" },
+	{ Name = "effect", Since = "0.1" },
+	{ Name = "derive", Since = "0.1" },
+	{ Name = "switch", Since = "0.1" },
+	{ Name = "show", Since = "0.1" },
+	{ Name = "indexes", Since = "0.1" },
+	{ Name = "values", Since = "0.1" },
+	-- util
+	{ Name = "cleanup", Since = "0.1" },
+	{ Name = "untrack", Since = "0.1" },
+	{ Name = "read", Since = "0.1" },
+	{ Name = "batch", Since = "0.2.0" },
+	{ Name = "context", Since = "0.3.0" },
+	-- animations and actions
+	{ Name = "spring", Since = "0.1" },
+	{ Name = "action", Since = "0.1" },
+	{ Name = "changed", Since = "0.1" },
+	-- other
+	{ Name = "apply", Since = "0.1" },
+	{ Name = "step", Since = "0.1" },
+}
+
+local Versions: { [string]: { [string]: boolean } } = {}
+for index, version in VERSION_ORDER do
+	local available = {}
+	for _, info in FUNCTIONS do
+		if (table.find(VERSION_ORDER, info.Since) :: number) <= index then
+			available[info.Name] = true
+		end
+	end
+	Versions[version] = available
+end
+
+local Imports = { Functions = FUNCTIONS, Versions = Versions }
+
+-- Returns the `local x = Vide.x` lines for the selected functions.
+-- `vide` is the required library, or nil if it could not be located.
+function Imports.build(selected: { [string]: boolean }, vide: any): (string, { string })
+	local version: string? = nil
+	if vide and rawget(vide, "version") then
+		local v = rawget(vide, "version")
+		version = `{v.major}.{v.minor}.{v.patch}`
+	end
+	local known = if version then Versions[version] else nil
+
+	local lines, skipped = {}, {}
+	for _, info in FUNCTIONS do
+		local name = info.Name
+		if not selected[name] then
+			continue
+		end
+
+		-- Unlisted or unversioned Vide: check the library itself
+		local available = true
+		if known then
+			available = known[name] == true
+		elseif vide then
+			available = rawget(vide, name) ~= nil
+		end
+
+		if available then
+			table.insert(lines, `local {name} = Vide.{name}`)
+		else
+			table.insert(skipped, name)
+		end
+	end
+
+	return table.concat(lines, "\n"), skipped
+end
+
+return Imports
+]]></ProtectedString>
+							<string name="ScriptGuid">{B4B35E98-3CDA-45F1-BDD0-A37BFB2EDBD7}</string>
+							<BinaryString name="AttributesSerialize"></BinaryString>
+							<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+							<bool name="DefinesCapabilities">false</bool>
+							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+							<string name="Name">vide-imports</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
+							<int64 name="SourceAssetId">-1</int64>
+							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+							<UniqueId name="UniqueId">5333408c301944fd0b43e32100005393</UniqueId>
+						</Properties>
+					</Item>
 				</Item>
 				<Item class="Folder" referent="RBX25F07F02581D495AA155139DCFA5FFC1">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -12582,6 +12353,7 @@ return Reader
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">objects</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">75283bb0b46267620a8e4818000021ac</UniqueId>
@@ -12606,6 +12378,7 @@ return vide
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">vide</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">75283bb0b46267620a8e481800002176</UniqueId>
@@ -12645,6 +12418,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">action</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002177</UniqueId>
@@ -12822,6 +12596,7 @@ return apply
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">apply</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002178</UniqueId>
@@ -12860,6 +12635,7 @@ return batch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">batch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002179</UniqueId>
@@ -12915,6 +12691,7 @@ return branch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">branch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217a</UniqueId>
@@ -12948,6 +12725,7 @@ return changed
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">changed</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217b</UniqueId>
@@ -13006,6 +12784,7 @@ return cleanup ::
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">cleanup</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217c</UniqueId>
@@ -13095,6 +12874,7 @@ return context
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">context</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217d</UniqueId>
@@ -13217,6 +12997,7 @@ return create :: Create
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">create</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217e</UniqueId>
@@ -13345,6 +13126,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">defaults</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000217f</UniqueId>
@@ -13378,6 +13160,7 @@ return derive
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">derive</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002180</UniqueId>
@@ -13405,6 +13188,7 @@ return effect :: (<T>(callback: (T) -> T, initial_value: T) -> ()) & ((callback:
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">effect</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002181</UniqueId>
@@ -13432,6 +13216,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">flags</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002182</UniqueId>
@@ -13768,6 +13553,7 @@ return table.freeze {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">graph</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002183</UniqueId>
@@ -13908,6 +13694,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">implicit_effect</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002184</UniqueId>
@@ -14044,6 +13831,7 @@ return indexes
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">indexes</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002185</UniqueId>
@@ -14179,6 +13967,7 @@ return vide
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">lib</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002186</UniqueId>
@@ -14205,6 +13994,7 @@ return mount :: (<T>(component: () -> T, target: Instance) -> () -> ()) & ((comp
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">mount</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002187</UniqueId>
@@ -14225,6 +14015,7 @@ return read
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">read</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002188</UniqueId>
@@ -14275,6 +14066,7 @@ return root :: <T...>(fn: (destroy: () -> ()) -> T...) -> (() -> (), T...)
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">root</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002189</UniqueId>
@@ -14326,6 +14118,7 @@ return show
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">show</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218a</UniqueId>
@@ -14372,6 +14165,7 @@ return source :: (<T>(initial_value: T) -> Source<T>) & (<T>() -> Source<T>)
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">source</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218b</UniqueId>
@@ -14715,6 +14509,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">spring</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218c</UniqueId>
@@ -14844,6 +14639,7 @@ return switch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">switch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218d</UniqueId>
@@ -14886,6 +14682,7 @@ return function() return timeout, update_timeouts end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">timeout</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218e</UniqueId>
@@ -14926,6 +14723,7 @@ return untrack :: ( <T>(fn: () -> T) -> T ) & ( (fn: () -> ()) -> () )
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">untrack</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e48180000218f</UniqueId>
@@ -15072,6 +14870,7 @@ return values
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">values</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">75283bb0b46267620a8e481800002190</UniqueId>
@@ -15083,6 +14882,9 @@ return values
 		</Item>
 		<Item class="Folder" referent="RBX5714C91AA92343D1B5BDD5B720F7427B">
 			<Properties>
+				<Content name="ExplorerIconContent">
+					<null></null>
+				</Content>
 				<Color3 name="IconTint">
 					<R>0</R>
 					<G>0</G>
@@ -15093,6 +14895,7 @@ return values
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">Packages</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029e7</UniqueId>
@@ -15107,6 +14910,7 @@ return values
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">Vide</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ea</UniqueId>
@@ -15146,6 +14950,7 @@ end
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">action</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029eb</UniqueId>
@@ -15323,6 +15128,7 @@ return apply
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">apply</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ec</UniqueId>
@@ -15361,6 +15167,7 @@ return batch
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">batch</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ed</UniqueId>
@@ -15416,6 +15223,7 @@ return branch
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">branch</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ee</UniqueId>
@@ -15449,6 +15257,7 @@ return changed
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">changed</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ef</UniqueId>
@@ -15507,6 +15316,7 @@ return cleanup ::
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">cleanup</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f0</UniqueId>
@@ -15596,6 +15406,7 @@ return context
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">context</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f1</UniqueId>
@@ -15721,6 +15532,7 @@ return (create :: any) :: Create
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">create</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f2</UniqueId>
@@ -15845,6 +15657,7 @@ return {
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">defaults</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f3</UniqueId>
@@ -15878,6 +15691,7 @@ return derive
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">derive</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f4</UniqueId>
@@ -15905,6 +15719,7 @@ return effect :: (<T>(callback: (T) -> T, initial_value: T) -> ()) & ((callback:
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">effect</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f5</UniqueId>
@@ -15932,6 +15747,7 @@ return {
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">flags</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f6</UniqueId>
@@ -16268,6 +16084,7 @@ return table.freeze {
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">graph</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f7</UniqueId>
@@ -16408,6 +16225,7 @@ return {
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">implicit_effect</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f8</UniqueId>
@@ -16544,6 +16362,7 @@ return indexes
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">indexes</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029f9</UniqueId>
@@ -16679,6 +16498,7 @@ return vide
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">lib</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029fa</UniqueId>
@@ -16705,6 +16525,7 @@ return mount :: (<T>(component: () -> T, target: Instance) -> () -> ()) & ((comp
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">mount</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029fb</UniqueId>
@@ -16725,6 +16546,7 @@ return read
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">read</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029fc</UniqueId>
@@ -16775,6 +16597,7 @@ return root :: <T...>(fn: (destroy: () -> ()) -> T...) -> (() -> (), T...)
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">root</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029fd</UniqueId>
@@ -16826,6 +16649,7 @@ return show
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">show</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029fe</UniqueId>
@@ -16872,6 +16696,7 @@ return source :: (<T>(initial_value: T) -> Source<T>) & (<T>() -> Source<T>)
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">source</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000029ff</UniqueId>
@@ -17215,6 +17040,7 @@ end
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">spring</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002a00</UniqueId>
@@ -17344,6 +17170,7 @@ return switch
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">switch</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002a01</UniqueId>
@@ -17386,6 +17213,7 @@ return function() return timeout, update_timeouts end
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">timeout</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002a02</UniqueId>
@@ -17426,6 +17254,7 @@ return untrack :: ( <T>(fn: () -> T) -> T ) & ( (fn: () -> ()) -> () )
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">untrack</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002a03</UniqueId>
@@ -17572,6 +17401,7 @@ return values
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">values</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c300002a04</UniqueId>
@@ -17580,6 +17410,9 @@ return values
 			</Item>
 			<Item class="Folder" referent="RBXF8CA27993789429399B52B59BD54A331">
 				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
 					<Color3 name="IconTint">
 						<R>0</R>
 						<G>0</G>
@@ -17590,12 +17423,16 @@ return values
 					<bool name="DefinesCapabilities">false</bool>
 					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 					<string name="Name">_Index</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
 					<int64 name="SourceAssetId">-1</int64>
 					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 					<UniqueId name="UniqueId">1285ace39948a4a90a81f1f000002eb7</UniqueId>
 				</Properties>
 				<Item class="Folder" referent="RBX52069DEFA47A45318FF01B01AAB8CD72">
 					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
 						<Color3 name="IconTint">
 							<R>0</R>
 							<G>0</G>
@@ -17613,6 +17450,7 @@ Um9vdFBhY2thZ2UDAQ==]]></BinaryString>
 						<bool name="DefinesCapabilities">false</bool>
 						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 						<string name="Name">centau_vide@0.4.1</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
 						<int64 name="SourceAssetId">-1</int64>
 						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 						<UniqueId name="UniqueId">78bf008835871b450a8df56600003bbf</UniqueId>
@@ -17637,6 +17475,7 @@ return vide
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">vide</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 							<UniqueId name="UniqueId">78bf008835871b450a8df56600003bc0</UniqueId>
@@ -17676,6 +17515,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">action</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bc2</UniqueId>
@@ -17853,6 +17693,7 @@ return apply
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">apply</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bc4</UniqueId>
@@ -17891,6 +17732,7 @@ return batch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">batch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bc6</UniqueId>
@@ -17946,6 +17788,7 @@ return branch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">branch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bc8</UniqueId>
@@ -17979,6 +17822,7 @@ return changed
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">changed</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bca</UniqueId>
@@ -18037,6 +17881,7 @@ return cleanup ::
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">cleanup</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bcc</UniqueId>
@@ -18126,6 +17971,7 @@ return context
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">context</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bce</UniqueId>
@@ -18248,6 +18094,7 @@ return create :: Create
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">create</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bd0</UniqueId>
@@ -18376,6 +18223,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">defaults</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bd2</UniqueId>
@@ -18409,6 +18257,7 @@ return derive
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">derive</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bd4</UniqueId>
@@ -18436,6 +18285,7 @@ return effect :: (<T>(callback: (T) -> T, initial_value: T) -> ()) & ((callback:
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">effect</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bd6</UniqueId>
@@ -18463,6 +18313,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">flags</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bd8</UniqueId>
@@ -18799,6 +18650,7 @@ return table.freeze {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">graph</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bda</UniqueId>
@@ -18939,6 +18791,7 @@ return {
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">implicit_effect</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bdc</UniqueId>
@@ -19075,6 +18928,7 @@ return indexes
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">indexes</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bde</UniqueId>
@@ -19210,6 +19064,7 @@ return vide
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">lib</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003be0</UniqueId>
@@ -19236,6 +19091,7 @@ return mount :: (<T>(component: () -> T, target: Instance) -> () -> ()) & ((comp
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">mount</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003be2</UniqueId>
@@ -19256,6 +19112,7 @@ return read
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">read</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003be4</UniqueId>
@@ -19306,6 +19163,7 @@ return root :: <T...>(fn: (destroy: () -> ()) -> T...) -> (() -> (), T...)
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">root</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003be6</UniqueId>
@@ -19357,6 +19215,7 @@ return show
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">show</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003be8</UniqueId>
@@ -19403,6 +19262,7 @@ return source :: (<T>(initial_value: T) -> Source<T>) & (<T>() -> Source<T>)
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">source</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bea</UniqueId>
@@ -19746,6 +19606,7 @@ end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">spring</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bec</UniqueId>
@@ -19875,6 +19736,7 @@ return switch
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">switch</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bee</UniqueId>
@@ -19917,6 +19779,7 @@ return function() return timeout, update_timeouts end
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">timeout</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bf0</UniqueId>
@@ -19957,6 +19820,7 @@ return untrack :: ( <T>(fn: () -> T) -> T ) & ( (fn: () -> ()) -> () )
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">untrack</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bf2</UniqueId>
@@ -20103,6 +19967,7 @@ return values
 								<bool name="DefinesCapabilities">false</bool>
 								<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 								<string name="Name">values</string>
+								<BinaryString name="SerializedOverrides"></BinaryString>
 								<int64 name="SourceAssetId">-1</int64>
 								<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 								<UniqueId name="UniqueId">78bf008835871b450a8df56600003bf4</UniqueId>
@@ -20144,6 +20009,7 @@ return values
 							<bool name="DefinesCapabilities">false</bool>
 							<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 							<string name="Name">wally.toml</string>
+							<BinaryString name="SerializedOverrides"></BinaryString>
 							<int64 name="SourceAssetId">-1</int64>
 							<SharedString name="Tags">CRyFSzt2/FQh2Fixj0ubZw==</SharedString>
 							<UniqueId name="UniqueId">78bf008835871b450a8df56600003bf6</UniqueId>
@@ -20161,6 +20027,7 @@ return values
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ServerScriptService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000039c</UniqueId>
@@ -20173,9 +20040,122 @@ return values
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">ServerStorage</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c30000039d</UniqueId>
+		</Properties>
+		<Item class="Folder" referent="RBXC63ED2FA26174E24A139E83ACAFB100B">
+			<Properties>
+				<Content name="ExplorerIconContent">
+					<null></null>
+				</Content>
+				<Color3 name="IconTint">
+					<R>0</R>
+					<G>0</G>
+					<B>0</B>
+				</Color3>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+				<string name="Name">Eclipse Animator Saves</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+				<UniqueId name="UniqueId">5333408c301944fd0b43e321000044dd</UniqueId>
+			</Properties>
+			<Item class="Folder" referent="RBXB968036C790C46B293C6F6643689DFC7">
+				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
+					<Color3 name="IconTint">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<BinaryString name="AttributesSerialize">AQAAABQAAABFY2xpcHNlRWZmZWN0U3RvcmFnZQMB</BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">EclipseEffectStorage</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5333408c301944fd0b43e321000044de</UniqueId>
+				</Properties>
+			</Item>
+			<Item class="Folder" referent="RBX700E1FBA65D343069E9964D9683EEF86">
+				<Properties>
+					<Content name="ExplorerIconContent">
+						<null></null>
+					</Content>
+					<Color3 name="IconTint">
+						<R>0</R>
+						<G>0</G>
+						<B>0</B>
+					</Color3>
+					<BinaryString name="AttributesSerialize"></BinaryString>
+					<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+					<bool name="DefinesCapabilities">false</bool>
+					<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+					<string name="Name">EclipseRecovery</string>
+					<BinaryString name="SerializedOverrides"></BinaryString>
+					<int64 name="SourceAssetId">-1</int64>
+					<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+					<UniqueId name="UniqueId">5333408c301944fd0b43e32100004fbd</UniqueId>
+				</Properties>
+				<Item class="Folder" referent="RBX128D89546DBC4987AE214D9D517C6DE0">
+					<Properties>
+						<Content name="ExplorerIconContent">
+							<null></null>
+						</Content>
+						<Color3 name="IconTint">
+							<R>0</R>
+							<G>0</G>
+							<B>0</B>
+						</Color3>
+						<BinaryString name="AttributesSerialize"></BinaryString>
+						<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+						<bool name="DefinesCapabilities">false</bool>
+						<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+						<string name="Name">LegacySettings</string>
+						<BinaryString name="SerializedOverrides"></BinaryString>
+						<int64 name="SourceAssetId">-1</int64>
+						<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+						<UniqueId name="UniqueId">5333408c301944fd0b43e32100004fbe</UniqueId>
+					</Properties>
+				</Item>
+			</Item>
+		</Item>
+	</Item>
+	<Item class="ServiceVisibilityService" referent="RBX3AD18C17E9C74BC0970B1BF071230A31">
+		<Properties>
+			<BinaryString name="HiddenServices">AAAAAA==</BinaryString>
+			<BinaryString name="VisibleServices">AAAAAA==</BinaryString>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">ServiceVisibilityService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000003ae</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VideoService" referent="RBX568B213C937A47AEB2EFDD1044384236">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000004a7</UniqueId>
 		</Properties>
 	</Item>
 	<Item class="HttpService" referent="RBX31922E2D091A4714AAE2DAEE0E93948C">
@@ -20186,6 +20166,7 @@ return values
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">HttpService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000003b1</UniqueId>
@@ -20198,6 +20179,7 @@ return values
 				<G>0.5</G>
 				<B>0.5</B>
 			</Color3>
+			<float name="AmbientOcclusionIntensity">1</float>
 			<float name="Brightness">1.98124921</float>
 			<Color3 name="ColorShift_Bottom">
 				<R>0</R>
@@ -20222,6 +20204,7 @@ return values
 			<float name="FogStart">0</float>
 			<float name="GeographicLatitude">41.7332993</float>
 			<bool name="GlobalShadows">false</bool>
+			<token name="LightAttenuationMode">0</token>
 			<token name="LightingStyle">1</token>
 			<Color3 name="OutdoorAmbient">
 				<R>0.5</R>
@@ -20241,21 +20224,10 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">Lighting</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000004a4</UniqueId>
-		</Properties>
-	</Item>
-	<Item class="VideoService" referent="RBX568B213C937A47AEB2EFDD1044384236">
-		<Properties>
-			<BinaryString name="AttributesSerialize"></BinaryString>
-			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-			<bool name="DefinesCapabilities">false</bool>
-			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-			<string name="Name">VideoService</string>
-			<int64 name="SourceAssetId">-1</int64>
-			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
-			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000004a7</UniqueId>
 		</Properties>
 	</Item>
 	<Item class="LodDataService" referent="RBXE428AC5ACDEC4979BAD6B8BD01FD1DB0">
@@ -20265,6 +20237,7 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">LodDataService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000004a8</UniqueId>
@@ -20286,6 +20259,7 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">TestService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000004e6</UniqueId>
@@ -20339,6 +20313,7 @@ return {
 				<bool name="DefinesCapabilities">false</bool>
 				<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 				<string name="Name">LuauLSP_Settings</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
 				<int64 name="SourceAssetId">-1</int64>
 				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 				<UniqueId name="UniqueId">432cb735059a26040aca570e0000261c</UniqueId>
@@ -20352,13 +20327,59 @@ return {
 			<bool name="DefinesCapabilities">false</bool>
 			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
 			<string name="Name">SerializationService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
 			<int64 name="SourceAssetId">-1</int64>
 			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
 			<UniqueId name="UniqueId">132e18f07c5ed51c0a7957c3000006eb</UniqueId>
 		</Properties>
 	</Item>
+	<Item class="VideoScreenCaptureService" referent="RBX66D55A1FC96945A5AE22619719CE96D9">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VideoScreenCaptureService</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5333408c301944fd0b43e3210000049b</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="VirtualInputManager" referent="RBX0745D0CFDA034B7EB0432E1C2A4A0C1C">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">VirtualInputManager</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5333408c301944fd0b43e32100000542</UniqueId>
+		</Properties>
+	</Item>
+	<Item class="AnimationFromVideoCreatorService" referent="RBXD47CB5D5DBF440E8BB26248C5FFD782B">
+		<Properties>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+			<string name="Name">Instance</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			<UniqueId name="UniqueId">5333408c301944fd0b43e32100000544</UniqueId>
+		</Properties>
+	</Item>
 	<SharedStrings>
 		<SharedString md5="CRyFSzt2/FQh2Fixj0ubZw==">X3dhbGx5dG9tbA==</SharedString>
+		<SharedString md5="leDEa27wHRPaBssaK0OoqQ==">AQAAABUAAAACAAAAan8/AAUAAAAAAAADAAAAP39rIAMAAAAAAAAEAAAAf2Y/MAMAAAAAAAAF
+AAAAilY+UAMAAAAAAAAGAAAAj35fEAUAAAAAAAAHAAAAi21PEAIAAAAAAAAIAAAAZmxvgAMA
+AAAAAAAJAAAAZbDqEAYAAAAAAAAKAAAAw8faMAUAAAAAAAALAAAAiVpHkAMAAAAAAAAMAAAA
+Oi4kQAUAAAAAAAANAAAAHh4lFAMAAAAAAAAOAAAAZlw7UAUAAAAAAAAPAAAA6JxKJAMAAAAA
+AAAQAAAAc3trYAUAAAAAAAARAAAAhHtacAMAAAAAAAASAAAAgcLgAAYAAAAAAAATAAAAc4RK
+BAUAAAAAAAAUAAAAxr21cAUAAAAAAAAVAAAAzq2UNAMAAAAAAAAWAAAAlJSMRAMAAAAAAAA=</SharedString>
 		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
 	</SharedStrings>
 </roblox>

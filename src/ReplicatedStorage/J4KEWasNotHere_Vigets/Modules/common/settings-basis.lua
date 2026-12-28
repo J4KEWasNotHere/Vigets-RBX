@@ -44,6 +44,7 @@ return {
 		local Modules = pluginRoot.Modules
 		local Constants = require(Modules.external.constants)
 		local Fetcher = require(Modules.external.fetcher)
+		local Imports = require(Modules.files["vide-imports"])
 
 		local button =
 			toolbar:CreateButton(`Settings`, `{Constants.Name} Settings`, Constants.SettingsIcon)
@@ -58,6 +59,18 @@ return {
 
 		local wrapCreations = Value(initialWrapCreations)
 		exported_settings.WrapCreations = wrapCreations
+
+		local initialNolint = pluginInstance:GetSetting("IncludeNolint")
+		if typeof(initialNolint) ~= "boolean" then
+			initialNolint = true
+		end
+
+		local includeNolint = Value(initialNolint)
+		exported_settings.IncludeNolint = includeNolint
+
+		local savedImports = pluginInstance:GetSetting("Imports")
+		local selectedImports = Value(if typeof(savedImports) == "table" then savedImports else {})
+		exported_settings.Imports = selectedImports
 
 		local function onSelectionChanged()
 			return
@@ -153,6 +166,33 @@ return {
 				TextColor3 = Color3.fromRGB(220, 220, 220),
 				TextSize = 14,
 			})
+		end
+
+		local function buildImportCheckboxes()
+			local checkboxes = {}
+			for index, info in Imports.Functions do
+				local name = info.Name
+				local since = if info.Since ~= "0.1" then ` ({info.Since}+)` else ""
+
+				table.insert(
+					checkboxes,
+					Checkbox({
+						Text = name .. since,
+						LayoutOrder = index,
+						Value = Value(selectedImports:get()[name] == true),
+						OnChange = function(value)
+							local updated = table.clone(selectedImports:get())
+							updated[name] = value
+							selectedImports:set(updated)
+							pcall(function()
+								pluginInstance:SetSetting("Imports", updated)
+							end)
+						end,
+					})
+				)
+			end
+
+			return makeCard(checkboxes, nil, 1)
 		end
 
 		local function buildVersionSections()
@@ -254,6 +294,25 @@ return {
 							end)
 						end,
 					}),
+
+					Checkbox({
+						Text = "Include --!nolint",
+						Value = includeNolint,
+						OnChange = function(value)
+							includeNolint:set(value)
+							pcall(function()
+								pluginInstance:SetSetting("IncludeNolint", value)
+							end)
+						end,
+					}),
+
+					makeCard({
+						VerticalCollapsibleSection({
+							Text = "Import Functionality",
+							Collapsed = true,
+							[Children] = buildImportCheckboxes(),
+						}),
+					}, 0),
 
 					makeSectionHeader("Setup"),
 

@@ -115,8 +115,8 @@ local ResourceNameMap: { [string]: boolean } = {}
 local ResourcePathMap: { [string]: string } = {}
 
 local Constants = require("../external/constants")
-local InstanceProperties = require("../external/instance-properties") :: { [string]: { string } }
-local InstanceDefaults = require("../external/instance-defaults") :: { [string]: { [string]: any } }
+local Resolver = require("./property-resolver")
+local Imports = require("./vide-imports")
 
 local Lint = require("./simple-linter")
 
@@ -215,33 +215,6 @@ end
 
 -- Main Utility
 
-local function isDefaultValue(className: string, property: string, value: any): boolean
-	if property == "Name" and value == className then
-		return true
-	end
-
-	local classDefaults = InstanceDefaults[className]
-	if not classDefaults then
-		return false
-	end
-
-	local defaultValue = classDefaults[property]
-
-	if defaultValue == ".__readasnil" then
-		return value == nil
-	end
-
-	if defaultValue == nil then
-		return false
-	end
-
-	if typeof(value) == "number" and typeof(defaultValue) == "number" then
-		return math.abs(value - defaultValue) < 0.0001
-	end
-
-	return value == defaultValue
-end
-
 local function isModule(inst: ModuleScript?): boolean
 	if inst and typeof(inst) == "Instance" and inst:IsA("ModuleScript") then
 		return true
@@ -277,154 +250,6 @@ local function isComplexType(inst: Instance): boolean
 	return false
 end
 
-local ProperitesToExclude: { string } = { "IsLoaded" }
-
-local function serializeInstance(instance: Instance): InstanceData?
-	assert(
-		isAllowedType(instance) or isComplexType(instance),
-		`{instance.ClassName} is not a valid class name`
-	)
-
-	local data = {}
-	local properties = InstanceProperties[instance.ClassName]
-	if not properties then
-		return nil
-	end
-
-	local cornerOverrides: { [string]: boolean }
-	local forceIncludeCorners: boolean = false
-
-	if instance.ClassName == "UICorner" then
-		cornerOverrides = {}
-		local inst = instance :: UICorner
-
-		local tl = inst.TopLeftRadius
-		local tr = inst.TopRightRadius
-		local bl = inst.BottomLeftRadius
-		local br = inst.BottomRightRadius
-
-		if tl == tr and tr == bl and bl == br then
-			cornerOverrides["TopLeftRadius"] = true
-			cornerOverrides["TopRightRadius"] = true
-			cornerOverrides["BottomLeftRadius"] = true
-			cornerOverrides["BottomRightRadius"] = true
-
-			data["CornerRadius"] = tl
-		else
-			cornerOverrides["CornerRadius"] = true
-			forceIncludeCorners = true
-
-			data["TopLeftRadius"] = tl
-			data["TopRightRadius"] = tr
-			data["BottomLeftRadius"] = bl
-			data["BottomRightRadius"] = br
-		end
-	end
-
-	if not isDefaultValue(instance.ClassName, "Name", instance.Name) then
-		data["Name"] = instance.Name
-	end
-
-	data["ClassName"] = instance.ClassName
-
-	for _, property: string in properties do
-		if table.find(ProperitesToExclude, property) then
-			continue
-		end
-
-		if cornerOverrides and cornerOverrides[property] then
-			continue
-		end
-
-		if
-			forceIncludeCorners
-			and (
-				property == "TopLeftRadius"
-				or property == "TopRightRadius"
-				or property == "BottomLeftRadius"
-				or property == "BottomRightRadius"
-			)
-		then
-			continue
-		end
-
-		local value = instance[property]
-		if isDefaultValue(instance.ClassName, property, value) then
-			continue
-		end
-
-		data[property] = value
-	end
-
-	if #instance:GetChildren() > 0 then
-		data._children = {}
-
-		for _, child in instance:GetChildren() do
-			if isComplexType(child) then
-				table.insert(data._children, {
-					Name = child.Name,
-					ClassName = child.ClassName,
-					_complexInstance = child,
-				})
-			elseif isAllowedType(child) then
-				local ok, childData = pcall(serializeInstance, child)
-				if ok and childData then
-					table.insert(data._children, childData)
-				end
-			end
-		end
-	end
-
-	return data
-end
-
-local function createFromSerializedInstance(data: InstanceData): Instance
-	if data._complexInstance then
-		local ok, clone = pcall(function()
-			return (data._complexInstance :: Instance):Clone()
-		end)
-
-		assert(ok and clone, `Failed to clone complex instance for {data.Name}`)
-
-		if data.Name then
-			clone.Name = data.Name
-		end
-
-		return clone
-	end
-
-	local ok, instance = pcall(Instance.new, data.ClassName)
-
-	assert(
-		isAllowedType(instance) or isComplexType(instance),
-		`{data.ClassName} is not a valid class name`
-	)
-	assert(ok, `Cannot create an instance of class "{data.ClassName}" from {data.Name}`)
-
-	for property, value in data do
-		if property == "_children" then
-			for _, childData in value do
-				local child = createFromSerializedInstance(childData)
-				if child and (isAllowedType(child) or isComplexType(child)) then
-					child.Parent = instance
-				end
-			end
-		elseif property ~= "_complexInstance" then
-			local ok2, result = pcall(function()
-				instance[property] = value
-			end)
-
-			if not ok2 then
-				warn(
-					`Failed to set property: {property} on {instance.ClassName}: {tostring(result)}`
-				)
-			end
-		end
-	end
-
-	return instance
-end
-
 local function isVide(vide: any): boolean
 	if not isModule(vide) then
 		return false
@@ -437,42 +262,6 @@ local function isVide(vide: any): boolean
 	end
 
 	if typeof(data) == "table" and typeof(data.create) == "function" then
-		return true
-	end
-
-	return false
-end
-
-local function isVideApp(inst: any): boolean
-	if not isModule(inst) then
-		return false
-	end
-
-	local ok, data = pcall(require, inst)
-	if not ok then
-		if DEBUG then
-			warn(`Failed to require module {inst.Name}: {tostring(data)}`)
-		end
-		return false
-	end
-
-	return typeof(data) == "function"
-end
-
-local function isStory(story: any): boolean
-	if not isModule(story) then
-		return false
-	end
-
-	local ok, data = pcall(require, story)
-	if not ok then
-		if DEBUG then
-			warn(`Failed to require story module {story.Name}: {tostring(data)}`)
-		end
-		return false
-	end
-
-	if typeof(data) == "table" and typeof(data.story) == "function" then
 		return true
 	end
 
@@ -531,6 +320,196 @@ local function locateVide(): ModuleScript?
 	end
 
 	return nil
+end
+
+-- The required Vide library, used to build default-value baselines
+local function getVide(): any
+	local ok, module = pcall(locateVide)
+	if not ok or not module then
+		return nil
+	end
+	local required, vide = pcall(require, module)
+	return if required then vide else nil
+end
+
+local ProperitesToExclude: { string } = { "IsLoaded" }
+
+local function serializeInstance(instance: Instance): InstanceData?
+	assert(
+		isAllowedType(instance) or isComplexType(instance),
+		`{instance.ClassName} is not a valid class name`
+	)
+
+	local data = {}
+	local cornerOverrides: { [string]: boolean }
+	local forceIncludeCorners: boolean = false
+
+	if instance.ClassName == "UICorner" then
+		cornerOverrides = {}
+		local inst = instance :: UICorner
+
+		local tl = inst.TopLeftRadius
+		local tr = inst.TopRightRadius
+		local bl = inst.BottomLeftRadius
+		local br = inst.BottomRightRadius
+
+		if tl == tr and tr == bl and bl == br then
+			cornerOverrides["TopLeftRadius"] = true
+			cornerOverrides["TopRightRadius"] = true
+			cornerOverrides["BottomLeftRadius"] = true
+			cornerOverrides["BottomRightRadius"] = true
+
+			data["CornerRadius"] = tl
+		else
+			cornerOverrides["CornerRadius"] = true
+			forceIncludeCorners = true
+
+			data["TopLeftRadius"] = tl
+			data["TopRightRadius"] = tr
+			data["BottomLeftRadius"] = bl
+			data["BottomRightRadius"] = br
+		end
+	end
+
+	if instance.Name ~= instance.ClassName then
+		data["Name"] = instance.Name
+	end
+
+	data["ClassName"] = instance.ClassName
+
+	for property, value in Resolver.getChanged(instance, getVide()) do
+		if table.find(ProperitesToExclude, property) then
+			continue
+		end
+
+		-- UICorner radii were already handled above
+		if
+			cornerOverrides
+			and (cornerOverrides[property] or (forceIncludeCorners and data[property]))
+		then
+			continue
+		end
+
+		data[property] = value
+	end
+
+	if #instance:GetChildren() > 0 then
+		data._children = {}
+
+		for _, child in instance:GetChildren() do
+			if isComplexType(child) then
+				table.insert(data._children, {
+					Name = child.Name,
+					ClassName = child.ClassName,
+					_complexInstance = child,
+				})
+			elseif isAllowedType(child) then
+				local ok, childData = pcall(serializeInstance, child)
+				if ok and childData then
+					table.insert(data._children, childData)
+				end
+			end
+		end
+	end
+
+	return data
+end
+
+local function createFromSerializedInstance(data: InstanceData): Instance
+	if data._complexInstance then
+		local ok, clone = pcall(function()
+			return (data._complexInstance :: Instance):Clone()
+		end)
+
+		assert(ok and clone, `Failed to clone complex instance for {data.Name}`)
+
+		if data.Name then
+			clone.Name = data.Name
+		end
+
+		return clone
+	end
+
+	local instance: any = Resolver.createBaseline(data.ClassName, getVide())
+	assert(instance, `Cannot create an instance of class "{data.ClassName}" from {data.Name}`)
+	assert(
+		isAllowedType(instance) or isComplexType(instance),
+		`{data.ClassName} is not a valid class name`
+	)
+
+	for property, value in data do
+		if property == "_children" then
+			for _, childData in value do
+				local child = createFromSerializedInstance(childData)
+				if child and (isAllowedType(child) or isComplexType(child)) then
+					child.Parent = instance
+				end
+			end
+		elseif property ~= "_complexInstance" and property ~= "ClassName" then
+			local ok2, result = pcall(function()
+				instance[property] = value
+			end)
+
+			if not ok2 then
+				warn(
+					`Failed to set property: {property} on {instance.ClassName}: {tostring(result)}`
+				)
+			end
+		end
+	end
+
+	return instance
+end
+
+local function isVideApp(inst: any): boolean
+	if not isModule(inst) then
+		return false
+	end
+
+	local ok, data = pcall(require, inst)
+	if not ok then
+		if DEBUG then
+			warn(`Failed to require module {inst.Name}: {tostring(data)}`)
+		end
+		return false
+	end
+
+	return typeof(data) == "function"
+end
+
+local function isStory(story: any): boolean
+	if not isModule(story) then
+		return false
+	end
+
+	local ok, data = pcall(require, story)
+	if not ok then
+		if DEBUG then
+			warn(`Failed to require story module {story.Name}: {tostring(data)}`)
+		end
+		return false
+	end
+
+	if typeof(data) == "table" and typeof(data.story) == "function" then
+		return true
+	end
+
+	return false
+end
+
+-- require() caches by ModuleScript, so build from a temporary copy to pick up edits
+local function freshCopy(module: ModuleScript): ModuleScript
+	local copy = module:Clone()
+	copy.Parent = module.Parent
+	return copy
+end
+
+-- Removes the --!nolint header when the setting is off
+local function applyHeader(source: string, options: { [string]: any }?): string
+	if options and options.IncludeNolint == false then
+		return (source:gsub("^%-%-!nolint%s*", ""))
+	end
+	return source
 end
 
 -- Instance Reader
@@ -616,6 +595,14 @@ local function serializeValue(value: any): string
 		return `Vector2.new({fmt(value.X)}, {fmt(value.Y)})`
 	elseif t == "Vector3" then
 		return `Vector3.new({fmt(value.X)}, {fmt(value.Y)}, {fmt(value.Z)})`
+	elseif t == "CFrame" then
+		local parts = { value:GetComponents() }
+		for i, n in parts do
+			parts[i] = fmt(n)
+		end
+		return `CFrame.new({table.concat(parts, ", ")})`
+	elseif t == "BrickColor" then
+		return `BrickColor.new({string.format("%q", value.Name)})`
 	elseif t == "Instance" then
 		local ok, varName = pcall(function()
 			return registerResource(value)
@@ -736,6 +723,21 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 
 	local vide_path = if vide_inst then getRequirePath(vide_inst) else "nil"
 
+	local selected: { [string]: boolean } = (options and options.Imports) or {}
+
+	-- Reserve the template's own names so resources can't shadow them
+	CurrentResources = {}
+	ResourcePathMap = {}
+	ResourceNameMap = {}
+	for _, name in { "Vide", "create", "props", "resources", "elements", "isPreview", "RunService" } do
+		ResourceNameMap[name] = true
+	end
+	for name, enabled in selected do
+		if enabled then
+			ResourceNameMap[name] = true
+		end
+	end
+
 	local sourceCode = ""
 
 	if instance.ClassName == "ScreenGui" then
@@ -796,9 +798,19 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 		sourceCode = string.format(VIDE_TEMPLATE, vide_path, body)
 	end
 
+	local importLines, skipped = Imports.build(selected, getVide())
+	if #skipped > 0 then
+		warn(`Vigets: not available in this Vide version, skipped: {table.concat(skipped, ", ")}`)
+	end
+	if importLines ~= "" then
+		sourceCode = sourceCode:gsub("local create = Vide%.create", function(line)
+			return line .. "\n" .. importLines
+		end, 1)
+	end
+
 	local ModuleScript = Instance.new("ModuleScript")
 	ModuleScript.Name = `{instance.Name}-Vide`
-	ModuleScript.Source = Lint(sourceCode)
+	ModuleScript.Source = applyHeader(Lint(sourceCode), options)
 
 	if CurrentResources and #CurrentResources > 0 then
 		local resourceFolder = Instance.new("Folder")
@@ -821,39 +833,44 @@ function Reader.SerializeToVide(instance: Instance, options: { [string]: any }?)
 	return ModuleScript
 end
 
+-- Runs a component and returns the Instance it creates
+local function buildApp(appModule: ModuleScript, props: { [any]: any }): Instance?
+	-- ScreenGui components return a plain table in edit mode without this
+	props.__vigetOverride = true
+
+	local ok, App = pcall(require, appModule)
+	if not ok or typeof(App) ~= "function" then
+		warn(`Failed to require Vide module {appModule.Name}: {tostring(App)}`)
+		return nil
+	end
+
+	local ok2, instance = pcall(App, props)
+	if not ok2 or typeof(instance) ~= "Instance" then
+		warn(`Vide module {appModule.Name} did not return an Instance: {tostring(instance)}`)
+		return nil
+	end
+
+	return instance
+end
+
 function Reader.DeserializeFromVide(moduleScript: ModuleScript): Instance?
 	if not isModule(moduleScript) then
 		return nil
 	end
 
-	local ok, App = pcall(require, moduleScript)
-	if not ok or typeof(App) ~= "function" then
-		warn(`Failed to require Vide module {moduleScript.Name}: {tostring(App)}`)
-		return nil
-	end
+	local copy = freshCopy(moduleScript)
+	local instance = buildApp(copy, {})
+	copy:Destroy()
 
-	local ok2, instance = pcall(App, { __vigetOverride = true })
-	if not ok2 or typeof(instance) ~= "Instance" then
-		warn(`Vide module {moduleScript.Name} did not return an Instance: {tostring(instance)}`)
-		return nil
+	if instance then
+		instance.Parent = moduleScript.Parent or moduleScript
 	end
-
-	instance.Parent = moduleScript.Parent or moduleScript
 	return instance
 end
 
 -- Experimental
 
-local DYNAMIC_MARKER = "--> Dynamic Vide Element"
-
-local function isDynamicVideApp(moduleScript: ModuleScript): boolean
-	local ok, source = pcall(function()
-		return moduleScript.Source
-	end)
-	return ok and typeof(source) == "string" and source:find(DYNAMIC_MARKER, 1, true) ~= nil
-end
-
-function Reader.VideAppToStory(app: ModuleScript): ModuleScript?
+function Reader.VideAppToStory(app: ModuleScript, options: { [string]: any }?): ModuleScript?
 	if not isModule(app) then
 		return nil
 	end
@@ -864,11 +881,12 @@ function Reader.VideAppToStory(app: ModuleScript): ModuleScript?
 	local storyScript = Instance.new("ModuleScript")
 	storyScript.Name = `{app.Name}.story`
 
-	storyScript.Source = Lint(string.format(
+	local source = Lint(string.format(
 		STORY_TEMPLATE,
 		`script.Parent`, -- no exact path yet..
 		if videModule then getRequirePath(videModule) else "nil"
 	))
+	storyScript.Source = applyHeader(source, options)
 
 	storyScript.Parent = app
 	return storyScript
@@ -885,38 +903,20 @@ function Reader.DeserializeFromStory(moduleScript: ModuleScript): Instance?
 		return nil
 	end
 
-	local ok, AppFn = pcall(require, appModule)
-	if not ok or typeof(AppFn) ~= "function" then
-		warn(`Failed to require App for story {moduleScript.Name}: {tostring(AppFn)}`)
-		return nil
-	end
+	local appCopy = freshCopy(appModule :: ModuleScript)
+	local storyCopy = appCopy:FindFirstChild(moduleScript.Name)
 
-	local ok2, dynamic = pcall(isDynamicVideApp, appModule)
-	dynamic = ok2 and dynamic or false
-
-	local ok4, storyData = pcall(require, moduleScript)
-
-	local controls = (
-		ok4
-		and typeof(storyData) == "table"
-		and typeof(storyData.controls) == "table"
-	)
+	local ok, storyData = pcall(require, storyCopy)
+	local controls = (ok and typeof(storyData) == "table" and typeof(storyData.controls) == "table")
 			and storyData.controls
 		or {}
 
-	local props = table.clone(controls)
+	local instance = buildApp(appCopy, table.clone(controls))
+	appCopy:Destroy()
 
-	if dynamic then
-		props.__vigetOverride = true
+	if instance then
+		instance.Parent = appModule
 	end
-
-	local ok3, instance = pcall(AppFn, props)
-	if not ok3 or typeof(instance) ~= "Instance" then
-		warn(`Story {moduleScript.Name} did not return an Instance: {tostring(instance)}`)
-		return nil
-	end
-
-	instance.Parent = moduleScript.Parent or moduleScript
 	return instance
 end
 

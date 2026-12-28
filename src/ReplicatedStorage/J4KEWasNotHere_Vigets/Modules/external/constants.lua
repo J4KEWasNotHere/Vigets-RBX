@@ -3,8 +3,8 @@ const Constants = {
 	Icon = "rbxassetid://135928770766655",
 	SettingsIcon = "rbxassetid://77235068921027",
 
-	Version = "1.0.14",
-	VersionTip = "",
+	Version = "1.1.7",
+	VersionTip = "-lts",
 
 	WidgetSize = Vector2.new(230, 200),
 	SettingsWidgetSize = Vector2.new(240, 220),

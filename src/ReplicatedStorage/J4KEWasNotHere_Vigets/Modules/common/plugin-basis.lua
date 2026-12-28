@@ -72,8 +72,8 @@ return {
 				Applies = function(inst: Instance)
 					return inst:IsA("ModuleScript") and Reader.IsVideApp(inst)
 				end,
-				Run = function(inst: ModuleScript)
-					return Reader.VideAppToStory(inst)
+				Run = function(inst: ModuleScript, options)
+					return Reader.VideAppToStory(inst, options)
 				end,
 			},
 			{
