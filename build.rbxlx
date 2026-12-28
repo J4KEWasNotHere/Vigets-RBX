@@ -251,18 +251,18 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 		<Item class="Camera" referent="RBXC61E6F7C265C4E5CBDE0FF03C8A6E333">
 			<Properties>
 				<CoordinateFrame name="CFrame">
-					<X>-57.7454567</X>
-					<Y>-80.1968689</Y>
-					<Z>90.390007</Z>
-					<R00>-0.790910721</R00>
-					<R01>-0.284951836</R01>
-					<R02>0.541537344</R02>
-					<R10>-0</R10>
-					<R11>0.88496393</R11>
-					<R12>0.465659708</R12>
-					<R20>-0.611931503</R20>
-					<R21>0.368295252</R21>
-					<R22>-0.699927509</R22>
+					<X>-60.2347908</X>
+					<Y>-79.5712128</Y>
+					<Z>89.328392</Z>
+					<R00>-0.918245256</R00>
+					<R01>-0.204555795</R01>
+					<R02>0.339090914</R02>
+					<R10>1.4901163e-08</R10>
+					<R11>0.856263638</R11>
+					<R12>0.516538978</R12>
+					<R20>-0.396012336</R20>
+					<R21>0.474309474</R21>
+					<R22>-0.786259949</R22>
 				</CoordinateFrame>
 				<Ref name="CameraSubject">null</Ref>
 				<token name="CameraType">0</token>
@@ -10109,7 +10109,7 @@ return {
 	Icon = "rbxassetid://135928770766655",
 	SettingsIcon = "rbxassetid://77235068921027",
 
-	Version = "1.1.2",
+	Version = "1.1.7",
 	VersionTip = "-lts",
 
 	WidgetSize = Vector2.new(230, 200),
